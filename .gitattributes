@@ -1,0 +1,10 @@
+* text=auto
+*.png binary
+*.apk binary
+*.jar binary
+*.m3u text eol=lf
+*.m3u8 text eol=lf
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.py text eol=lf

@@ -1,0 +1,2326 @@
+{
+ "CCTV4": [
+  {
+   "group": "",
+   "title": "CCTV4",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 92,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv4_audio/1797422443_15178736.ts"
+  },
+  {
+   "group": "",
+   "title": "4K南国都市频道",
+   "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 135,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://tencentplay.gztv.com/live/nanguodushi-1796412499.ts?txspiseq=109172337237611658465"
+  },
+  {
+   "group": "",
+   "title": "CCTV4",
+   "url": "http://120.76.248.139/live/bfgd/4200000063.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 120,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000063&redirect=1&hls_segment=4_0_1_2_3_4_3589.ts"
+  }
+ ],
+ "CCTV2": [
+  {
+   "group": "",
+   "title": "CCTV2",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 315,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv2_audio/1797422442_15177369.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV2",
+   "url": "http://61.136.172.236:9901/tsfile/live/0002_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 450,
+   "msg": "seg 65536B TS ct=application/octet-stream;charset=UTF-8",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://61.136.172.236:9901/tsfile/live/live_2_1_32011514.ts?key=txiptv&key2=32011514"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-2",
+   "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1794,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.162.26:82/live/cctv2md/segment_87698.ts"
+  }
+ ],
+ "CCTV3": [
+  {
+   "group": "",
+   "title": "CCTV3",
+   "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 568,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://gmxw.7766.org:808/hls/91/546824233743.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV3",
+   "url": "http://120.76.248.139/live/bfgd/4200000062.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 229,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000062&redirect=1&hls_segment=4_0_1_2_3_4_11794.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-3",
+   "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2434,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.239.226:81/live/cctv3md/segment_106790.ts"
+  }
+ ],
+ "CCTV5": [
+  {
+   "group": "",
+   "title": "CCTV5",
+   "url": "http://183.11.239.36:808/hls/93/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 119,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://183.11.239.36:808/hls/93/546826985092.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-5",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2268,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.224.154:82/live/cctv5p/segment_85351.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV5",
+   "url": "http://120.76.248.139/live/bfgd/4200000064.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 119,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000064&redirect=1&hls_segment=4_0_1_2_3_4_11784.ts"
+  }
+ ],
+ "CCTV6": [
+  {
+   "group": "",
+   "title": "CCTV6",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 133,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv6_audio/1797422440_15180650.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-6",
+   "url": "http://69.30.245.50/live/cctv6.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2305,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.241.18:82/live/cctv6md/segment_3900.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV6",
+   "url": "http://58.57.40.22:9901/tsfile/live/1006_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 108,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV5+": [
+  {
+   "group": "",
+   "title": "CCTV5+",
+   "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 117,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000246&redirect=1&hls_segment=4_0_1_2_3_4_11789.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV5+",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 142,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv5plus_audio/1797422447_15178896.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV5+",
+   "url": "http://58.57.40.22:9901/tsfile/live/1005_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 101,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV7": [
+  {
+   "group": "",
+   "title": "CCTV7",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 116,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv7_audio/1797422443_15178524.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV7",
+   "url": "http://112.46.85.60:8009/hls/504/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 389,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://112.46.85.60:8009/hls/504/8826177032605.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV7",
+   "url": "http://183.11.239.36:808/hls/25/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 72,
+   "msg": "HTTP Error 404: Not Found",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV8": [
+  {
+   "group": "",
+   "title": "CCTV8",
+   "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 79,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://gmxw.7766.org:808/hls/96/546829102750.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV8",
+   "url": "http://183.11.239.36:808/hls/96/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 1100,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://183.11.239.36:808/hls/96/546829102750.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-8",
+   "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2293,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.115.106:81/live/cctv8md/segment_119629.ts"
+  }
+ ],
+ "CCTV9": [
+  {
+   "group": "",
+   "title": "CCTV9",
+   "url": "http://183.11.239.36:808/hls/27/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 79,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://183.11.239.36:808/hls/27/546827489366.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-9",
+   "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2285,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://74.91.26.218:81/live/cctv9md/segment_119628.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-9",
+   "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2268,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.98.98:82/live/cctv9md/segment_119628.ts"
+  }
+ ],
+ "CCTV12": [
+  {
+   "group": "",
+   "title": "CCTV12",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 106,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv12_audio/1797422448_15177584.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-12",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2254,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.32.90:82/live/cctv12md/segment_118740.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-12",
+   "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2316,
+   "msg": "HTTP Error 502: Bad Gateway",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV13": [
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-13",
+   "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 94,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000067&redirect=1&hls_segment=4_0_1_2_3_4_18609.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV13",
+   "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 138,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://event.pull.hebtv.com/jishi/cp1-599122042.ts?ctyun_app=jishi&ctyun_stream=cp1&ctyun_rate=0.000"
+  },
+  {
+   "group": "",
+   "title": "CCTV13",
+   "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 95,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1_1080P/427087.ts?wsApp=HLS"
+  }
+ ],
+ "CCTV10": [
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-10",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2248,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/cctv10/segment_94873.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-10",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2250,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.35.234:88/applive/byt/segment_18755.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV10",
+   "url": "http://58.57.40.22:9901/tsfile/live/1010_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 64,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV14": [
+  {
+   "group": "",
+   "title": "CCTV14",
+   "url": "https://event.pull.hebtv.com/jishi/cp2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 340,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://event.pull.hebtv.com/jishi/cp2-599122151.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-14",
+   "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2283,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.50.82:81/live/cctv14/segment_115283.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV14",
+   "url": "http://58.57.40.22:9901/tsfile/live/1014_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 53,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV11": [
+  {
+   "group": "",
+   "title": "CCTV11",
+   "url": "http://61.136.172.236:9901/tsfile/live/0011_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 262,
+   "msg": "seg 65536B TS ct=application/octet-stream;charset=UTF-8",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://61.136.172.236:9901/tsfile/live/live_11_1_32011428.ts?key=txiptv&key2=32011428"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-11",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2318,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/cctv11/segment_119627.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-11",
+   "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2986,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.239.226:81/live/cctv11md/segment_119173.ts"
+  }
+ ],
+ "CCTV1": [
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-1",
+   "url": "http://198.204.228.26/live/cctv1hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1829,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.241.18:82/live/cctv1md/segment_118745.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV1",
+   "url": "http://play.kankanlive.com/live/1661761962676984.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 346,
+   "msg": "timed out",
+   "ok": false,
+   "stage": "exception"
+  },
+  {
+   "group": "",
+   "title": "CCTV1",
+   "url": "http://58.57.40.22:9901/tsfile/live/0001_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 237,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "CCTV17": [
+  {
+   "group": "",
+   "title": "CCTV17",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 151,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://piccpndali.v.myalicdn.com/audio/cctv17_audio/1797422449_15109449.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-17",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3192,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.98.98:82/live/cctv17md/segment_108706.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-17",
+   "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2535,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.50.82:81/live/cctv17/segment_108705.ts"
+  }
+ ],
+ "CCTV16": [
+  {
+   "group": "",
+   "title": "CCTV16",
+   "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 1090,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://gmxw.7766.org:808/hls/169/546834745717.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV16",
+   "url": "http://183.11.239.36:808/hls/169/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 2355,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://183.11.239.36:808/hls/169/546834745717.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-16",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2160,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.98.98:82/live/cctv16md/segment_118742.ts"
+  }
+ ],
+ "浙江卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "浙江卫视",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 52,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p/0/00008ab1e3caf0ba_49eb488_98910.ts"
+  },
+  {
+   "group": "",
+   "title": "浙江卫视",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 56,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p/0/000090a4669a13c9_4e437e8_1bcb5c.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "浙江卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1741,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.245.226:82/live/zjws/segment_110708.ts"
+  }
+ ],
+ "CCTV15": [
+  {
+   "group": "",
+   "title": "CCTV15",
+   "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 1085,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://gmxw.7766.org:808/hls/102/546833329041.ts"
+  },
+  {
+   "group": "📺央视频道",
+   "title": "CCTV-15",
+   "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2254,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.241.18:82/live/cctv15md/segment_96503.ts"
+  },
+  {
+   "group": "",
+   "title": "CCTV15",
+   "url": "http://58.57.40.22:9901/tsfile/live/1015_1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 61,
+   "msg": "<urlopen error timed out>",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "湖南卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "湖南卫视",
+   "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 83,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.00000.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "湖南卫视",
+   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 420,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-7092538-1-hls.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "湖南卫视",
+   "url": "http://107.150.60.122/live/hnwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1842,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.168.234:88/applive/hnws/segment_110707.ts"
+  }
+ ],
+ "北京卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "北京卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 103,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000083&redirect=1&hls_segment=4_0_1_2_3_4_13385.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "北京卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1722,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.250.98:82/live/bjws/segment_119178.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "北京卫视",
+   "url": "http://107.150.60.122/live/bjwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1777,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.254.58:82/live/bjws/segment_119172.ts"
+  }
+ ],
+ "广东卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "广东卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000092.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 85,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000092&redirect=1&hls_segment=4_0_1_2_3_4_1142.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "广东卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1710,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://173.208.212.130:82/live/105/segment_18757.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "广东卫视",
+   "url": "http://107.150.60.122/live/gdwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1883,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.179.26:88/applive/gdws/segment_119622.ts"
+  }
+ ],
+ "江苏卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "江苏卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2735,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://208.110.86.66:82/live/jsws/segment_110708.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "江苏卫视",
+   "url": "http://107.150.60.122/live/jswshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3946,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.179.26:88/applive/jsws/segment_110709.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "江苏卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5829,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://208.110.86.66:82/live/jsws/segment_110709.ts"
+  }
+ ],
+ "山东卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "山东卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000099.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 208,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000099&redirect=1&hls_segment=4_0_1_2_3_4_18610.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "山东卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 10371,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.250.98:82/live/sdws/segment_95984.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "山东卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3133,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/sdws/segment_95982.ts"
+  }
+ ],
+ "东方卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "东方卫视",
+   "url": "http://107.150.60.122/live/dfwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2327,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.179.26:88/applive/dfws/segment_3536.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "东方卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2500,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://208.110.86.66:82/live/dfws/segment_3540.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "东方卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3640,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://208.110.86.66:82/live/dfws/segment_3540.ts"
+  }
+ ],
+ "深圳卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "深圳卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000100.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 101,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000100&redirect=1&hls_segment=4_0_1_2_3_4_5116.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "深圳卫视",
+   "url": "http://107.150.60.122/live/szwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5505,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://142.54.179.26:88/applive/szws/segment_89534.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "深圳卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2670,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://173.208.212.130:82/live/105/segment_18757.ts"
+  }
+ ],
+ "湖北卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "湖北卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 100,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000102&redirect=1&hls_segment=4_0_1_2_3_4_15226.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "湖北卫视",
+   "url": "http://107.150.60.122/live/hbwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2261,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://173.208.188.114:82/live/hbws/segment_119173.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "湖北卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2985,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://208.110.86.66:82/live/hbws/segment_119173.ts"
+  }
+ ],
+ "河北卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "河北卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 84,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000108&redirect=1&hls_segment=4_0_1_2_3_4_5750.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "河北卫视",
+   "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 187,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://event.pull.hebtv.com/live/live101-599125512.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "河北卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1997,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.224.154:82/live/hews/segment_66991.ts"
+  }
+ ],
+ "安徽卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "安徽卫视",
+   "url": "http://198.204.228.26/live/ahwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1919,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.221.218:82/live/ahws/segment_86099.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "安徽卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1925,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.221.218:82/live/ahws/segment_86099.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "安徽卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2689,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.250.98:82/live/ahws/segment_86103.ts"
+  }
+ ],
+ "四川卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "四川卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5399,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/scws/segment_122301.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "四川卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 10152,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/scws/segment_122301.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "四川卫视",
+   "url": "http://107.150.60.122/live/scwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4797,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.55.138:88/applive/scws/segment_122303.ts"
+  }
+ ],
+ "内蒙古卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "内蒙古卫视",
+   "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 212,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://play1-qk.nmtv.cn/live/1769652018126032-1796838434.ts?txspiseq=108051918395365362677"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "内蒙古卫视",
+   "url": "http://107.150.60.122/live/nmgws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3865,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.211.138:82/live/nmgws/segment_119626.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "内蒙古卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 6652,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.211.138:82/live/nmgws/segment_119627.ts"
+  }
+ ],
+ "江西卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "江西卫视",
+   "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 61,
+   "msg": "seg 65536B TS ct=application/octet-stream; charset=UTF-8",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_17285.ts?key=txiptv"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "江西卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 6898,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.251.138:82/live/jxws/segment_110708.ts"
+  }
+ ],
+ "河南卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "河南卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2215,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.224.154:82/live/haws/segment_98849.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "河南卫视",
+   "url": "http://107.150.60.122/live/hawshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3542,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://198.204.233.130:82/live/haws/segment_110708.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "河南卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 6999,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://198.204.233.130:82/live/haws/segment_110708.ts"
+  }
+ ],
+ "黑龙江卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "黑龙江卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 79,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000095&redirect=1&hls_segment=4_0_1_2_3_4_1166.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "黑龙江卫视",
+   "url": "http://107.150.60.122/live/hljwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2835,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.226.42:82/live/hljws/segment_99173.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "黑龙江卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1764,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.224.154:82/live/hljws/segment_98847.ts"
+  }
+ ],
+ "吉林卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "吉林卫视",
+   "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2404,
+   "msg": "seg 65536B TS ct=application/octet-stream;charset=UTF-8",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://221.7.175.154:8445/tsfile/live/live_1014_1_46443186.ts?key=txiptv&key2=46443186"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "吉林卫视",
+   "url": "http://107.150.60.122/live/jlwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 6183,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.226.42:82/live/jlws/segment_114511.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "吉林卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1675,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.224.154:82/live/jlws/segment_98849.ts"
+  }
+ ],
+ "辽宁卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "辽宁卫视",
+   "url": "http://198.204.228.26/live/lnwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3727,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:88/applive/lnws/segment_95912.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "辽宁卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 6727,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:88/applive/lnws/segment_95912.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "辽宁卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5241,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:82/live/lnws/segment_95912.ts"
+  }
+ ],
+ "云南卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "云南卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000482.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 117,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000482&redirect=1&hls_segment=4_0_1_2_3_4_18612.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "云南卫视",
+   "url": "http://107.150.60.122/live/ynwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4625,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.126.162:82/live/ynws/segment_80935.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "云南卫视",
+   "url": "http://192.151.150.154/live/ynwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2595,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.126.162:82/live/ynws/segment_80935.ts"
+  }
+ ],
+ "广西卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "广西卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000116.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 214,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000116&redirect=1&hls_segment=4_0_1_2_3_4_8936.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "广西卫视",
+   "url": "http://198.204.228.26/live/gxwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2059,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.221.218:82/live/gxws/segment_97286.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "广西卫视",
+   "url": "http://107.150.60.122/live/gxwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1789,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://173.208.212.130:82/live/gxws/segment_97286.ts"
+  }
+ ],
+ "天津卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "天津卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5409,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/tjws/segment_13327.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "天津卫视",
+   "url": "http://107.150.60.122/live/tjwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5850,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/tjws/segment_13327.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "天津卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 9282,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://63.141.250.98:82/live/tjws/segment_13329.ts"
+  }
+ ],
+ "甘肃卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "甘肃卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000119.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 98,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000119&redirect=1&hls_segment=4_0_1_2_3_4_5115.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "甘肃卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4496,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:82/live/gsws/segment_59937.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "甘肃卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2765,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.197.135.170:82/live/gsws/segment_59937.ts"
+  }
+ ],
+ "青海卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "青海卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000111.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 73,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000111&redirect=1&hls_segment=4_0_1_2_3_4_5107.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "青海卫视",
+   "url": "http://107.150.60.122/live/qhws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3482,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.60.122:88/applive/qhws/segment_111490.ts"
+  }
+ ],
+ "陕西卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "陕西卫视",
+   "url": "http://107.150.60.122/live/snwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4509,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.39.250:82/live/snws/segment_109382.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "陕西卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 9686,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.126.162:82/live/snws/segment_112363.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "陕西卫视",
+   "url": "http://192.151.150.154/live/snwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 5021,
+   "msg": "HTTP Error 502: Bad Gateway",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "贵州卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "贵州卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1777,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:82/live/gzws/segment_104578.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "贵州卫视",
+   "url": "http://107.150.60.122/live/gzwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1806,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://69.30.226.42:82/live/gzws/segment_104582.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "贵州卫视",
+   "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2386,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.230.74:88/applive/gzws/segment_104578.ts"
+  }
+ ],
+ "西藏卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "西藏卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 90,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000121&redirect=1&hls_segment=4_0_1_2_3_4_3579.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "西藏卫视",
+   "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 78,
+   "msg": "seg 65536B TS ct=application/octet-stream; charset=UTF-8",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://112.27.5.218:9901/tsfile/live/live_111_1_20128090.ts?key=txiptv&key2=20128090"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "西藏卫视",
+   "url": "http://107.150.60.122/live/xzws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3898,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.60.122:88/applive/xzws/segment_95464.ts"
+  }
+ ],
+ "海南卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "海南卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 104,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000473&redirect=1&hls_segment=4_0_1_2_3_4_18481.ts"
+  }
+ ],
+ "东南卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "东南卫视",
+   "url": "http://120.76.248.139/live/bfgd/4200000483.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 87,
+   "msg": "seg 65536B TS ct=application/octet-stream",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=hls&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000483&redirect=1&hls_segment=4_0_1_2_3_4_18614.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "东南卫视",
+   "url": "http://107.150.60.122/live/dnwshd.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2116,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://173.208.212.130:82/live/dnws/segment_98913.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "东南卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 1781,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.221.218:82/live/dnws/segment_98912.ts"
+  }
+ ],
+ "宁夏卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "宁夏卫视",
+   "url": "http://107.150.60.122/live/nxws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4413,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://192.187.126.162:82/live/nxws/segment_90182.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "宁夏卫视",
+   "url": "http://198.204.228.26/live/nxws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4188,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/nxws/segment_90178.ts"
+  }
+ ],
+ "重庆新闻": [
+  {
+   "group": "",
+   "title": "重庆重庆新闻",
+   "url": "http://stream3.xiancity.cn/5/sd/live.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 190,
+   "msg": "seg 18048B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://stream3.xiancity.cn/5/sd/5-ss-3298518200-1797114302-20261216T200143.ts?volcDst=MTAuMjA2LjI0LjEzNw"
+  }
+ ],
+ "广州电视台新闻频道": [
+  {
+   "group": "",
+   "title": "广州电视台新闻频道",
+   "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 116,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://tencentplay.gztv.com/live/xinwen-1796286273.ts?txspiseq=104999188133388140962"
+  }
+ ],
+ "广州电视台综合频道": [
+  {
+   "group": "",
+   "title": "广州电视台综合频道",
+   "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 141,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "https://tencentplay.gztv.com/live/zonghes-1796286266.ts?txspiseq=105152762381342924868"
+  }
+ ],
+ "福建福州新闻": [
+  {
+   "group": "",
+   "title": "福建福州新闻",
+   "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 140,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://live.zohi.tv/video/s10001-fztv-1/20261216/ts/2001/1797422469515@[duration].ts"
+  }
+ ],
+ "河北荆门新闻": [
+  {
+   "group": "",
+   "title": "河北荆门新闻",
+   "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 120,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://stream.jmtv.com.cn/xwzh_sd/1797421022/1797422477931.ts"
+  }
+ ],
+ "新疆卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "新疆卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4534,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/xjws/segment_1233.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "新疆卫视",
+   "url": "http://107.150.60.122/live/xjws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 7268,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/xjws/segment_1233.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "新疆卫视",
+   "url": "http://198.204.228.26/live/xjws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 2971,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/xjws/segment_1233.ts"
+  }
+ ],
+ "湖北江夏新闻综合": [
+  {
+   "group": "",
+   "title": "湖北江夏新闻综合",
+   "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 132,
+   "msg": "seg 65536B TS ct=video/vnd.dlna.mpeg-tts",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://59.175.226.142:280/gb28181/xwzh/gb28181_xwzh_1694128.ts?type=hls"
+  }
+ ],
+ "吉林东丰综合": [
+  {
+   "group": "",
+   "title": "吉林东丰综合",
+   "url": "http://stream5.jlntv.cn/df/sd/live.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 48,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://stream5.jlntv.cn/df_sd/1797420553/1797422481111.ts?_upt=211d89f81797429681"
+  }
+ ],
+ "三沙卫视": [
+  {
+   "group": "📡卫视频道",
+   "title": "三沙卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3211,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.35.234:88/applive/102/segment_18765.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "三沙卫视",
+   "url": "http://107.150.60.122/live/ssws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 7402,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/ssws/segment_16611.ts"
+  },
+  {
+   "group": "📡卫视频道",
+   "title": "三沙卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 8721,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://204.12.242.162:82/live/ssws/segment_16611.ts"
+  }
+ ],
+ "江苏句容新闻综合": [
+  {
+   "group": "",
+   "title": "江苏句容新闻综合",
+   "url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 239,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/media_w1962338681_235610.ts"
+  }
+ ],
+ "广东体育": [
+  {
+   "group": "",
+   "title": "广东体育",
+   "url": "http://183.11.239.36:808/hls/2/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 113,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://183.11.239.36:808/hls/2/546856651256.ts"
+  }
+ ],
+ "黑龙江哈尔滨新闻": [
+  {
+   "group": "",
+   "title": "黑龙江哈尔滨新闻",
+   "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 109,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://stream.hrbtv.net/xwzh_sd/1797421032/1797422483694.ts"
+  }
+ ],
+ "大湾区卫视": [
+  {
+   "group": "☘️广东频道",
+   "title": "大湾区卫视",
+   "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 3616,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.42.114:82/live/nfws/segment_18760.ts"
+  },
+  {
+   "group": "☘️广东频道",
+   "title": "大湾区卫视",
+   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 7652,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.42.114:82/live/nfws/segment_18760.ts"
+  },
+  {
+   "group": "☘️广东频道",
+   "title": "大湾区卫视",
+   "url": "http://198.204.228.26/live/nfws.m3u8",
+   "file": "guovin_gd.txt",
+   "type": "HLS",
+   "ms": 4050,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://107.150.42.114:82/live/nfws/segment_18760.ts"
+  }
+ ],
+ "安徽灵璧综合": [
+  {
+   "group": "",
+   "title": "安徽灵璧综合",
+   "url": "http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 107,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://live.cms.anhuinews.com/video/s10003-lbtv/2825180.ts"
+  }
+ ],
+ "亳州新闻": [
+  {
+   "group": "",
+   "title": "亳州新闻",
+   "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 601,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://61.147.211.54/zbbf2.ahbztv.com/live/416/1797422512.ts?zanhd&wsSession=001636f8f54935a0c0529d1b-179742251125789&wsIPSercert=54753d2d2054c67a986637208aff2555&wsBindIP=2&wsserid=1168272608362742477&wsApp=HLS"
+  }
+ ],
+ "福海汉语综合": [
+  {
+   "group": "",
+   "title": "福海汉语综合",
+   "url": "http://222.81.86.42:8060/hls/ch3/ch3.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 154,
+   "msg": "seg 23688B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://222.81.86.42:8060/hls/ch3/ch319787514.ts"
+  }
+ ],
+ "河南新野综合": [
+  {
+   "group": "",
+   "title": "河南新野综合",
+   "url": "http://live.dxhmt.cn:9081/tv/11329-1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 56,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://live.dxhmt.cn:9081/tv/11329-1-2973020.ts"
+  },
+  {
+   "group": "",
+   "title": "河南 新野综合",
+   "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 101,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://tvpull.dxhmt.cn:9081/tv/11329-1-2973020.ts"
+  }
+ ],
+ "湖南湘潭公共": [
+  {
+   "group": "",
+   "title": "湖南湘潭公共",
+   "url": "http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 234,
+   "msg": "empty",
+   "ok": false,
+   "stage": "segment"
+  }
+ ],
+ "湖南湘潭新闻综合": [
+  {
+   "group": "",
+   "title": "湖南湘潭新闻综合",
+   "url": "http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 203,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://live.hnxttv.com:9601/live/xwzh/800K/20261216/20/xwzh_1797422408_video_seq_4644.ts?BVUUID=801930758e8e0f19e74cedcb6f50ade6"
+  }
+ ],
+ "哈尔滨新闻综合": [
+  {
+   "group": "",
+   "title": "哈尔滨新闻综合",
+   "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 145,
+   "msg": "seg 65536B TS ct=video/mp2t",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://stream.hrbtv.net/xwzh_sd/1797421032/1797422483694.ts"
+  }
+ ],
+ "江苏靖江新闻综合": [
+  {
+   "group": "",
+   "title": "江苏靖江新闻综合",
+   "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 166,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://visit.jjbctv.com:1935/live/xwzhmb/media_w162296968_9101.ts"
+  }
+ ],
+ "大丰新闻": [
+  {
+   "group": "",
+   "title": "大丰新闻",
+   "url": "http://dafeng-tv-hls.cm.jstv.com/dafeng-tv/dafengyt.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 379,
+   "msg": "HTTP Error 404: Not Found",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "山东教育卫视": [
+  {
+   "group": "",
+   "title": "山东教育卫视",
+   "url": "http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 4116,
+   "msg": "seg 65536B TS ct=video/MP2T",
+   "ok": true,
+   "stage": "segment",
+   "seg_type": "TS",
+   "seg_url": "http://61.147.106.114/livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/1797422508.ts?wsSession=f0abbda1ba4944a7e0fbcb08-179742250872326&wsIPSercert=54753d2d2054c67a986637208aff2555&wsBindIP=2&wsserid=1168296823097296475&wsApp=HLS"
+  }
+ ],
+ "定西综合": [
+  {
+   "group": "",
+   "title": "定西综合",
+   "url": "https://play.kankanlive.com/live/1645679947087932.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 59,
+   "msg": "The read operation timed out",
+   "ok": false,
+   "stage": "exception"
+  },
+  {
+   "group": "",
+   "title": "定西综合",
+   "url": "https://play.kankanlive.com/live/1645679947087932.m3u8?zgand",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 43,
+   "msg": "The read operation timed out",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "甘肃古浪综合": [
+  {
+   "group": "",
+   "title": "甘肃古浪综合",
+   "url": "https://play.kankanlive.com/live/1619400940821967.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 74,
+   "msg": "The read operation timed out",
+   "ok": false,
+   "stage": "exception"
+  }
+ ],
+ "广西南宁新闻综合": [
+  {
+   "group": "",
+   "title": "广西南宁新闻综合",
+   "url": "http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8",
+   "file": "imdazui.m3u",
+   "type": "HLS",
+   "ms": 149,
+   "msg": "timed out",
+   "ok": false,
+   "stage": "exception"
+  }
+ ]
+}

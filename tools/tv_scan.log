@@ -1,0 +1,1460 @@
+#scan 2026-12-16 20:21:08
+
+#channels=355 sources=727 ok=628 fail=99
+
+FAIL	480	央视	CCTV-1 综合	1/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/cctv1hd.m3u8
+
+FAIL	38	央视	CCTV-1 综合	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv1.m3u8
+
+FAIL	416	央视	CCTV-1 综合	3/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+
+FAIL	25	央视	CCTV-1 综合	4/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv1hd.m3u8
+
+OK	4198	央视	CCTV-1 综合	5/6	65536B TS	http://cdn5.163189.xyz/163189/cctv1
+
+FAIL	300	央视	CCTV-1 综合	6/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/cctv1.m3u8
+
+OK	451	央视	CCTV-2 财经	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8
+
+OK	1272	央视	CCTV-2 财经	2/6	65536B TS	http://61.136.172.236:9901/tsfile/live/0002_1.m3u8
+
+OK	2914	央视	CCTV-2 财经	3/6	65536B TS	http://107.150.60.122/live/cctv2hd.m3u8
+
+FAIL	1353	央视	CCTV-2 财经	4/6	manifest: SocketException: recvfrom failed: ECONNRESET (Connection reset by peer)	http://198.204.228.26/live/cctv2hd.m3u8
+
+FAIL	438	央视	CCTV-2 财经	5/6	manifest: ConnectException: failed to connect to /192.187.115.106 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/cctv2hd.m3u8
+
+FAIL	36	央视	CCTV-2 财经	6/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv2.m3u8
+
+OK	403	央视	CCTV-3 综艺	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000062.m3u8
+
+OK	424	央视	CCTV-3 综艺	2/6	65536B TS	http://gmxw.7766.org:808/hls/91/index.m3u8
+
+FAIL	38	央视	CCTV-3 综艺	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv3hd.m3u8
+
+FAIL	38	央视	CCTV-3 综艺	4/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://69.30.245.50/live/cctv3.m3u8
+
+OK	2879	央视	CCTV-3 综艺	5/6	65536B TS	http://107.150.60.122/live/cctv3hd.m3u8
+
+OK	3139	央视	CCTV-3 综艺	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+
+OK	227	央视	CCTV-4 中文国际	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+
+OK	378	央视	CCTV-4 中文国际	2/6	65536B TS	http://120.76.248.139/live/bfgd/4200000063.m3u8
+
+OK	2591	央视	CCTV-4 中文国际	3/6	65536B TS	http://107.150.60.122/live/cctv4hd.m3u8
+
+FAIL	22	央视	CCTV-4 中文国际	4/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv4hd.m3u8
+
+FAIL	433	央视	CCTV-4 中文国际	5/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://173.208.212.130:8181/1080p/cctv4.m3u8
+
+OK	5429	央视	CCTV-4 中文国际	6/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+
+OK	101	央视	CCTV-5 体育	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8
+
+OK	268	央视	CCTV-5 体育	2/6	65536B TS	http://183.11.239.36:808/hls/93/index.m3u8
+
+OK	415	央视	CCTV-5 体育	3/6	65536B TS	http://120.76.248.139/live/bfgd/4200000064.m3u8
+
+OK	2334	央视	CCTV-5 体育	4/6	65536B TS	http://107.150.60.122/live/cctv5hd.m3u8
+
+OK	1616	央视	CCTV-5 体育	5/6	65536B TS	http://104.152.209.49:8181/720p/cctv5.m3u8
+
+OK	3130	央视	CCTV-5 体育	6/6	65536B TS	http://173.208.234.146/live/cctv5.m3u8
+
+OK	89	央视	CCTV-5+ 体育赛事	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8
+
+OK	383	央视	CCTV-5+ 体育赛事	2/6	65536B TS	http://120.76.248.139/live/bfgd/4200000246.m3u8
+
+OK	1612	央视	CCTV-5+ 体育赛事	3/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+
+OK	5277	央视	CCTV-5+ 体育赛事	4/6	65536B TS	http://114.228.118.207:7788/641886773
+
+OK	2484	央视	CCTV-5+ 体育赛事	5/6	65536B TS	http://173.208.234.146/live/cctv5p.m3u8
+
+FAIL	38	央视	CCTV-5+ 体育赛事	6/6	manifest: ProtocolException: Unexpected status line: <html>	http://116.237.170.51:7788/641886773
+
+OK	119	央视	CCTV-6 电影	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8
+
+FAIL	30	央视	CCTV-6 电影	2/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://69.30.245.50/live/cctv6.m3u8
+
+FAIL	442	央视	CCTV-6 电影	3/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.240.250:82/live/cctv6.m3u8
+
+FAIL	442	央视	CCTV-6 电影	4/6	manifest: ConnectException: failed to connect to /204.12.241.18 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/cctv6hd.m3u8
+
+FAIL	20	央视	CCTV-6 电影	5/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv6hd.m3u8
+
+OK	2844	央视	CCTV-6 电影	6/6	65536B TS	http://192.151.150.154/live/cctv6hd.m3u8
+
+OK	139	央视	CCTV-7 国防军事	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8
+
+OK	2116	央视	CCTV-7 国防军事	2/6	65536B TS	http://112.46.85.60:8009/hls/504/index.m3u8
+
+FAIL	20	央视	CCTV-7 国防军事	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv7hd.m3u8
+
+OK	4353	央视	CCTV-7 国防军事	4/6	65536B TS	http://107.150.60.122/live/cctv7hd.m3u8
+
+FAIL	23	央视	CCTV-7 国防军事	5/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://69.30.245.50/live/cctv7.m3u8
+
+OK	2279	央视	CCTV-7 国防军事	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
+
+OK	1375	央视	CCTV-8 电视剧	1/6	65536B TS	http://gmxw.7766.org:808/hls/96/index.m3u8
+
+OK	4088	央视	CCTV-8 电视剧	2/6	65536B TS	http://183.11.239.36:808/hls/96/index.m3u8
+
+FAIL	20	央视	CCTV-8 电视剧	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv8hd.m3u8
+
+FAIL	22	央视	CCTV-8 电视剧	4/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://69.30.245.50/live/cctv8.m3u8
+
+OK	6639	央视	CCTV-8 电视剧	5/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+
+FAIL	22	央视	CCTV-8 电视剧	6/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/cctv8.m3u8
+
+OK	817	央视	CCTV-9 纪录	1/6	65536B TS	http://183.11.239.36:808/hls/27/index.m3u8
+
+OK	3633	央视	CCTV-9 纪录	2/6	65536B TS	http://192.151.150.154/live/cctv9hd.m3u8
+
+FAIL	20	央视	CCTV-9 纪录	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv9hd.m3u8
+
+OK	2454	央视	CCTV-9 纪录	4/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
+
+OK	2660	央视	CCTV-9 纪录	5/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
+
+OK	2287	央视	CCTV-9 纪录	6/6	65536B TS	http://173.208.234.146/live/cctv9.m3u8
+
+FAIL	22	央视	CCTV-10 科教	1/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv10.m3u8
+
+FAIL	1398	央视	CCTV-10 科教	2/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+
+FAIL	28	央视	CCTV-10 科教	3/6	manifest: ConnectException: failed to connect to /69.30.245.50 (port 80) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://69.30.245.50/live/cctv10.m3u8
+
+FAIL	30	央视	CCTV-10 科教	4/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv10hd.m3u8
+
+OK	1909	央视	CCTV-10 科教	5/6	65536B TS	http://173.208.234.146/live/cctv10.m3u8
+
+OK	2211	央视	CCTV-10 科教	6/6	65536B TS	http://192.151.150.154/live/cctv10hd.m3u8
+
+OK	692	央视	CCTV-11 戏曲	1/6	65536B TS	http://61.136.172.236:9901/tsfile/live/0011_1.m3u8
+
+FAIL	36	央视	CCTV-11 戏曲	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv11.m3u8
+
+FAIL	23	央视	CCTV-11 戏曲	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv11hd.m3u8
+
+FAIL	496	央视	CCTV-11 戏曲	4/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/cctv11hd.m3u8
+
+FAIL	1421	央视	CCTV-11 戏曲	5/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+
+FAIL	366	央视	CCTV-11 戏曲	6/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+
+OK	139	央视	CCTV-12 社会与法	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
+
+FAIL	325	央视	CCTV-12 社会与法	2/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
+
+FAIL	429	央视	CCTV-12 社会与法	3/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://107.150.60.122/live/cctv12hd.m3u8
+
+OK	1942	央视	CCTV-12 社会与法	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+
+OK	5186	央视	CCTV-12 社会与法	5/6	65536B TS	http://cdn5.163189.xyz/163189/cctv12
+
+FAIL	757	央视	CCTV-12 社会与法	6/6	manifest: ConnectException: failed to connect to /38.49.214.220 (port 8082) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://104.152.209.49:8181/720p/cctv12.m3u8
+
+OK	664	央视	CCTV-13 新闻	1/6	65536B TS	https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
+
+OK	609	央视	CCTV-13 新闻	2/6	65536B TS	https://event.pull.hebtv.com/jishi/cp1.m3u8
+
+OK	441	央视	CCTV-13 新闻	3/6	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+
+OK	1119	央视	CCTV-13 新闻	4/6	65536B TS	http://120.76.248.139/live/bfgd/4200000067.m3u8
+
+FAIL	419	央视	CCTV-13 新闻	5/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
+
+FAIL	30	央视	CCTV-13 新闻	6/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv13hd.m3u8
+
+OK	447	央视	CCTV-14 少儿	1/6	65536B TS	https://event.pull.hebtv.com/jishi/cp2.m3u8
+
+OK	231	央视	CCTV-14 少儿	2/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+
+FAIL	48	央视	CCTV-14 少儿	3/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv14hd.m3u8
+
+FAIL	483	央视	CCTV-14 少儿	4/6	manifest: ConnectException: failed to connect to /204.12.241.18 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/cctv14hd.m3u8
+
+FAIL	31	央视	CCTV-14 少儿	5/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv14.m3u8
+
+OK	1784	央视	CCTV-14 少儿	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+
+OK	2741	央视	CCTV-15 音乐	1/6	65536B TS	http://gmxw.7766.org:808/hls/102/index.m3u8
+
+FAIL	125	央视	CCTV-15 音乐	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cctv15.m3u8
+
+FAIL	1181	央视	CCTV-15 音乐	3/6	manifest: ConnectException: failed to connect to /204.12.241.18 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/cctv15hd.m3u8
+
+FAIL	1353	央视	CCTV-15 音乐	4/6	manifest: ConnectException: failed to connect to /204.12.241.18 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
+
+FAIL	49	央视	CCTV-15 音乐	5/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv15hd.m3u8
+
+OK	2380	央视	CCTV-15 音乐	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
+
+OK	429	央视	CCTV-16 奥林匹克	1/6	65536B TS	http://gmxw.7766.org:808/hls/169/index.m3u8
+
+OK	2691	央视	CCTV-16 奥林匹克	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+
+OK	334	央视	CCTV-16 奥林匹克	3/6	65536B TS	http://183.11.239.36:808/hls/169/index.m3u8
+
+OK	1859	央视	CCTV-16 奥林匹克	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+
+OK	5581	央视	CCTV-16 奥林匹克	5/6	65536B TS	http://cdn5.163189.xyz/163189/cctv16
+
+OK	2389	央视	CCTV-16 奥林匹克	6/6	65536B TS	http://107.150.60.122/live/cctv16hd.m3u8
+
+OK	339	央视	CCTV-17 农业农村	1/6	65536B TS	https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
+
+FAIL	27	央视	CCTV-17 农业农村	2/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/cctv17hd.m3u8
+
+FAIL	1366	央视	CCTV-17 农业农村	3/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
+
+OK	2618	央视	CCTV-17 农业农村	4/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+
+FAIL	1479	央视	CCTV-17 农业农村	5/6	manifest: ConnectException: failed to connect to /107.150.32.90 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://107.150.60.122/live/cctv17hd.m3u8
+
+OK	2105	央视	CCTV-17 农业农村	6/6	65536B TS	http://198.204.228.26/live/cctv17hd.m3u8
+
+OK	3058	央视	央视台球	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+
+OK	2074	央视	央视台球	2/6	65536B TS	http://107.150.60.122/live/ystq.m3u8
+
+OK	2896	央视	央视台球	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
+
+OK	336	央视	央视台球	4/6	65536B TS	http://183.11.239.36:808/hls/73/index.m3u8
+
+OK	498	央视	央视台球	5/6	65536B TS	http://112.92.129.96:9898/hls/117/index.m3u8
+
+OK	2056	央视	央视台球	6/6	65536B TS	http://173.208.212.130:8181/720p/ystq.m3u8
+
+OK	961	央视	央视文化精品	1/4	65536B TS	http://183.11.239.36:808/hls/97/index.m3u8
+
+OK	2736	央视	央视文化精品	2/4	65536B TS	http://198.204.228.26/live/ysjp.m3u8
+
+OK	4807	央视	央视文化精品	3/4	65536B TS	http://173.208.212.130:8181/720p/ysjp.m3u8
+
+OK	3244	央视	央视文化精品	4/4	65536B TS	http://192.151.150.154/live/ysjp.m3u8
+
+FAIL	922	卫视	三沙卫视	1/3	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+
+FAIL	1078	卫视	三沙卫视	2/3	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://107.150.60.122/live/ssws.m3u8
+
+FAIL	817	卫视	三沙卫视	3/3	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
+
+OK	554	卫视	东南卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000483.m3u8
+
+OK	2126	卫视	东南卫视	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
+
+OK	2760	卫视	东南卫视	3/6	65536B TS	http://107.150.60.122/live/dnwshd.m3u8
+
+OK	2018	卫视	东南卫视	4/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
+
+FAIL	34	卫视	东南卫视	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/dnws.m3u8
+
+OK	2317	卫视	东南卫视	6/6	65536B TS	http://173.208.212.130:8181/720p/dnwshd.m3u8
+
+OK	2198	卫视	东方卫视	1/6	65536B TS	http://107.150.60.122/live/dfwshd.m3u8
+
+OK	3204	卫视	东方卫视	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+
+OK	3223	卫视	东方卫视	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
+
+OK	2192	卫视	东方卫视	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+
+OK	5143	卫视	东方卫视	5/6	65536B TS	https://epg.pw/stream/6aec3ea636542c53729b5c9dd290864ab04d4a69d2b9cb7864a9898779915898.m3u8
+
+FAIL	23	卫视	东方卫视	6/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/dfwshd.m3u8
+
+OK	386	卫视	云南卫视	1/3	65536B TS	http://120.76.248.139/live/bfgd/4200000482.m3u8
+
+OK	2754	卫视	云南卫视	2/3	65536B TS	http://192.151.150.154/live/ynwshd.m3u8
+
+OK	2613	卫视	云南卫视	3/3	65536B TS	http://107.150.60.122/live/ynwshd.m3u8
+
+OK	587	卫视	内蒙古卫视	1/3	65536B TS	http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+
+OK	1542	卫视	内蒙古卫视	2/3	65536B TS	http://107.150.60.122/live/nmgws.m3u8
+
+OK	5127	卫视	内蒙古卫视	3/3	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
+
+OK	3898	卫视	北京卫视	1/6	65536B TS	http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
+
+OK	397	卫视	北京卫视	2/6	65536B TS	http://120.76.248.139/live/bfgd/4200000083.m3u8
+
+OK	3074	卫视	北京卫视	3/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+
+OK	3944	卫视	北京卫视	4/6	65536B TS	http://107.150.60.122/live/bjwshd.m3u8
+
+OK	1979	卫视	北京卫视	5/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+
+FAIL	73	卫视	北京卫视	6/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/bjws.m3u8
+
+FAIL	24103	卫视	南方卫视	1/2	segment: SocketTimeoutException: null	http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+
+OK	4150	卫视	南方卫视	2/2	65536B TS	http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+
+OK	435	卫视	厦门卫视	1/6	65536B TS	http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
+
+OK	166	卫视	厦门卫视	2/6	65536B TS	http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
+
+OK	2099	卫视	厦门卫视	3/6	65536B TS	http://183.11.239.36:808/hls/17/index.m3u8
+
+OK	4208	卫视	厦门卫视	4/6	65536B TS	https://iptv.catvod.com/catvod.php?id=xmws
+
+OK	2272	卫视	厦门卫视	5/6	65536B TS	http://192.151.150.154/live/xmws.m3u8
+
+OK	2846	卫视	厦门卫视	6/6	65536B TS	http://198.204.228.26/live/xmws.m3u8
+
+OK	3338	卫视	吉林卫视	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
+
+OK	513	卫视	吉林卫视	2/6	65536B TS	http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+
+OK	2863	卫视	吉林卫视	3/6	65536B TS	http://107.150.60.122/live/jlwshd.m3u8
+
+OK	346	卫视	吉林卫视	4/6	65536B TS	http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8
+
+OK	3177	卫视	吉林卫视	5/6	53408B OTHER	https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
+
+OK	4351	卫视	吉林卫视	6/6	65536B TS	http://120.76.248.139/live/bfgd/4200000097.m3u8
+
+OK	2800	卫视	四川卫视	1/6	65536B TS	http://107.150.60.122/live/scwshd.m3u8
+
+FAIL	980	卫视	四川卫视	2/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+
+FAIL	47	卫视	四川卫视	3/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/scwshd.m3u8
+
+FAIL	419	卫视	四川卫视	4/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/scwshd.m3u8
+
+FAIL	38	卫视	四川卫视	5/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/scws.m3u8
+
+FAIL	1334	卫视	四川卫视	6/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqbv/scwshd.m3u8?auth=test20251009
+
+OK	3831	卫视	大湾区卫视	1/4	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+
+OK	5474	卫视	大湾区卫视	2/4	65536B TS	http://198.204.228.26/live/nfws.m3u8
+
+OK	5458	卫视	大湾区卫视	3/4	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+
+OK	6714	卫视	大湾区卫视	4/4	65536B TS	http://107.150.60.122/live/nfws.m3u8
+
+OK	3189	卫视	天津卫视	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+
+FAIL	2316	卫视	天津卫视	2/6	manifest: SocketException: recvfrom failed: ECONNRESET (Connection reset by peer)	http://107.150.60.122/live/tjwshd.m3u8
+
+OK	4069	卫视	天津卫视	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+
+FAIL	22	卫视	天津卫视	4/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/tjws.m3u8
+
+FAIL	413	卫视	天津卫视	5/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/tjwshd.m3u8
+
+FAIL	439	卫视	天津卫视	6/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://173.208.212.130:8181/720p/tjws.m3u8
+
+OK	3229	卫视	宁夏卫视	1/6	65536B TS	http://198.204.228.26/live/nxws.m3u8
+
+OK	2121	卫视	宁夏卫视	2/6	65536B TS	http://107.150.60.122/live/nxws.m3u8
+
+OK	3322	卫视	宁夏卫视	3/6	65536B TS	https://iptv.catvod.com/catvod.php?id=nxws
+
+FAIL	1014	卫视	宁夏卫视	4/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/nxws.m3u8?auth=testpub
+
+FAIL	467	卫视	宁夏卫视	5/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/nxws.m3u8
+
+OK	400	卫视	宁夏卫视	6/6	65536B TS	http://120.76.248.139/live/bfgd/4200000118.m3u8
+
+OK	2322	卫视	安徽卫视	1/6	65536B TS	http://198.204.228.26/live/ahwshd.m3u8
+
+FAIL	35	卫视	安徽卫视	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/ahws.m3u8
+
+OK	2518	卫视	安徽卫视	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+
+OK	3932	卫视	安徽卫视	4/6	65536B TS	http://107.150.60.122/live/ahwshd.m3u8
+
+FAIL	31	卫视	安徽卫视	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/ahws.m3u8
+
+OK	2190	卫视	安徽卫视	6/6	65536B TS	http://192.151.150.154/live/ahwshd.m3u8
+
+OK	450	卫视	山东卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000099.m3u8
+
+FAIL	369	卫视	山东卫视	2/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
+
+OK	6191	卫视	山东卫视	3/6	65536B TS	https://iptv.catvod.com/catvod.php?id=sdws
+
+FAIL	435	卫视	山东卫视	4/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/sdwshd.m3u8
+
+FAIL	22	卫视	山东卫视	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/sdws.m3u8
+
+FAIL	1099	卫视	山东卫视	6/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://173.208.212.130:8181/1080p/sdwshd.m3u8
+
+OK	8245	卫视	山东教育卫视	1/1	65536B TS	http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8
+
+OK	403	卫视	山西卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000109.m3u8
+
+OK	6879	卫视	山西卫视	2/6	65536B TS	http://198.204.228.26/live/sxwshd.m3u8
+
+OK	3832	卫视	山西卫视	3/6	65536B TS	http://192.151.150.154/live/sxwshd.m3u8
+
+OK	5474	卫视	山西卫视	4/6	65536B TS	https://iptv.catvod.com/catvod.php?id=sxiws
+
+OK	1507	卫视	山西卫视	5/6	65536B TS	http://107.150.60.122/live/sxwshd.m3u8
+
+OK	2590	卫视	山西卫视	6/6	65536B TS	http://173.208.212.130:8181/720p/sxwshd.m3u8
+
+OK	859	卫视	广东卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000092.m3u8
+
+OK	3170	卫视	广东卫视	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
+
+OK	2203	卫视	广东卫视	3/6	65536B TS	http://107.150.60.122/live/gdwshd.m3u8
+
+OK	3722	卫视	广东卫视	4/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
+
+OK	2896	卫视	广东卫视	5/6	65536B TS	https://iptv.catvod.com/catvod.php?id=gdws
+
+FAIL	1676	卫视	广东卫视	6/6	manifest: HTTP 403	https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
+
+OK	350	卫视	广西卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000116.m3u8
+
+OK	3400	卫视	广西卫视	2/6	65536B TS	http://107.150.60.122/live/gxwshd.m3u8
+
+OK	2946	卫视	广西卫视	3/6	65536B TS	http://198.204.228.26/live/gxwshd.m3u8
+
+OK	2080	卫视	广西卫视	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+
+OK	2037	卫视	广西卫视	5/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
+
+OK	3393	卫视	广西卫视	6/6	65536B TS	https://iptv.catvod.com/catvod.php?id=gxws
+
+OK	430	卫视	延边卫视	1/6	65536B TS	https://stream2.jlntv.cn/jlyb/sd/live.m3u8
+
+OK	131	卫视	延边卫视	2/6	65536B TS	http://stream2.jlntv.cn/jlyb/sd/live.m3u8
+
+OK	2620	卫视	延边卫视	3/6	65536B TS	http://satellitepull.cnr.cn/live/wxybws/playlist.m3u8
+
+OK	1354	卫视	延边卫视	4/6	65536B TS	http://120.76.248.139/live/bfgd/4200000117.m3u8
+
+OK	327	卫视	延边卫视	5/6	65536B TS	http://gmxw.7766.org:808/hls/15/index.m3u8
+
+OK	446	卫视	延边卫视	6/6	65536B TS	http://123.207.224.130:123/jilin/jilin.php?id=ybws
+
+FAIL	451	卫视	新疆卫视	1/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://198.204.228.26/live/xjws.m3u8
+
+OK	2520	卫视	新疆卫视	2/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
+
+FAIL	473	卫视	新疆卫视	3/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://107.150.60.122/live/xjws.m3u8
+
+FAIL	351	卫视	新疆卫视	4/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
+
+FAIL	1452	卫视	新疆卫视	5/6	manifest: ConnectException: failed to connect to /204.12.242.162 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://192.151.150.154/live/xjws.m3u8
+
+OK	3383	卫视	新疆卫视	6/6	65536B TS	https://iptv.catvod.com/catvod.php?id=xjws
+
+OK	1945	卫视	江苏卫视	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
+
+OK	3283	卫视	江苏卫视	2/6	65536B TS	http://107.150.60.122/live/jswshd.m3u8
+
+OK	4103	卫视	江苏卫视	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+
+OK	2167	卫视	江苏卫视	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+
+FAIL	31	卫视	江苏卫视	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/jswshd.m3u8
+
+OK	3853	卫视	江苏卫视	6/6	65536B TS	http://173.208.212.130:8181/720p/jsws.m3u8
+
+OK	305	卫视	江西卫视	1/2	65536B TS	http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+
+OK	3579	卫视	江西卫视	2/2	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+
+OK	342	卫视	河北卫视	1/3	65536B TS	https://event.pull.hebtv.com/live/live101.m3u8
+
+OK	863	卫视	河北卫视	2/3	65536B TS	http://120.76.248.139/live/bfgd/4200000108.m3u8
+
+OK	2288	卫视	河北卫视	3/3	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
+
+OK	2600	卫视	河南卫视	1/3	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+
+OK	1686	卫视	河南卫视	2/3	65536B TS	http://107.150.60.122/live/hawshd.m3u8
+
+OK	2904	卫视	河南卫视	3/3	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
+
+OK	188	卫视	浙江卫视	1/6	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+
+OK	238	卫视	浙江卫视	2/6	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+
+OK	366	卫视	浙江卫视	3/6	65536B TS	http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+
+OK	1906	卫视	浙江卫视	4/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+
+OK	2650	卫视	浙江卫视	5/6	65536B TS	http://107.150.60.122/live/zjwshd.m3u8
+
+OK	2419	卫视	浙江卫视	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+
+OK	391	卫视	海南卫视	1/4	65536B TS	http://120.76.248.139/live/bfgd/4200000473.m3u8
+
+OK	1272	卫视	海南卫视	2/4	65536B TS	http://183.11.239.36:808/hls/124/index.m3u8
+
+OK	4904	卫视	海南卫视	3/4	65536B TS	https://iptv.catvod.com/catvod.php?id=hinws
+
+OK	5137	卫视	海南卫视	4/4	62432B OTHER	https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
+
+OK	419	卫视	深圳卫视	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000100.m3u8
+
+OK	3452	卫视	深圳卫视	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+
+OK	2271	卫视	深圳卫视	3/6	65536B TS	http://107.150.60.122/live/szwshd.m3u8
+
+OK	3662	卫视	深圳卫视	4/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+
+FAIL	52	卫视	深圳卫视	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/szwshd.m3u8
+
+OK	4738	卫视	深圳卫视	6/6	65536B TS	http://198.204.228.26/live/szwshd.m3u8
+
+OK	357	卫视	湖北卫视	1/3	65536B TS	http://120.76.248.139/live/bfgd/4200000102.m3u8
+
+OK	2107	卫视	湖北卫视	2/3	65536B TS	http://107.150.60.122/live/hbwshd.m3u8
+
+OK	5354	卫视	湖北卫视	3/3	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
+
+OK	3076	卫视	湖南卫视	1/6	65536B TS	http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+
+OK	318	卫视	湖南卫视	2/6	65536B TS	https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+
+OK	370	卫视	湖南卫视	3/6	65536B TS	http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+
+OK	2618	卫视	湖南卫视	4/6	65536B TS	http://107.150.60.122/live/hnwshd.m3u8
+
+FAIL	37	卫视	湖南卫视	5/6	manifest: ConnectException: failed to connect to /74.91.26.218 (port 82) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://74.91.26.218:82/live/hnwshd.m3u8
+
+OK	4287	卫视	湖南卫视	6/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
+
+OK	374	卫视	甘肃卫视	1/3	65536B TS	http://120.76.248.139/live/bfgd/4200000119.m3u8
+
+OK	3591	卫视	甘肃卫视	2/3	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+
+OK	3867	卫视	甘肃卫视	3/3	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+
+OK	274	卫视	西藏卫视	1/4	65536B TS	http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+
+OK	544	卫视	西藏卫视	2/4	65536B TS	http://120.76.248.139/live/bfgd/4200000121.m3u8
+
+OK	3114	卫视	西藏卫视	3/4	65536B TS	http://107.150.60.122/live/xzws.m3u8
+
+OK	4025	卫视	西藏卫视	4/4	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
+
+OK	3483	卫视	贵州卫视	1/4	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+
+OK	2840	卫视	贵州卫视	2/4	65536B TS	http://107.150.60.122/live/gzwshd.m3u8
+
+FAIL	22	卫视	贵州卫视	3/4	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/gzws.m3u8
+
+OK	3987	卫视	贵州卫视	4/4	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
+
+OK	5526	卫视	辽宁卫视	1/4	65536B TS	http://198.204.228.26/live/lnwshd.m3u8
+
+OK	2186	卫视	辽宁卫视	2/4	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
+
+FAIL	20	卫视	辽宁卫视	3/4	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/lnws.m3u8
+
+OK	3472	卫视	辽宁卫视	4/4	65536B TS	http://107.150.60.122/live/lnwshd.m3u8
+
+OK	1946	卫视	重庆卫视	1/2	65536B TS	http://107.150.60.122/live/cqwshd.m3u8
+
+OK	1994	卫视	重庆卫视	2/2	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
+
+OK	8920	卫视	陕西卫视	1/2	65536B TS	http://107.150.60.122/live/snwshd.m3u8
+
+OK	2152	卫视	陕西卫视	2/2	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
+
+OK	362	卫视	青海卫视	1/2	65536B TS	http://120.76.248.139/live/bfgd/4200000111.m3u8
+
+OK	3483	卫视	青海卫视	2/2	65536B TS	http://107.150.60.122/live/qhws.m3u8
+
+OK	517	卫视	黑龙江卫视	1/4	65536B TS	http://120.76.248.139/live/bfgd/4200000095.m3u8
+
+OK	3355	卫视	黑龙江卫视	2/4	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+
+OK	1822	卫视	黑龙江卫视	3/4	65536B TS	http://107.150.60.122/live/hljwshd.m3u8
+
+OK	2638	卫视	黑龙江卫视	4/4	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
+
+OK	381	教育	CETV1	1/6	65536B TS	http://120.76.248.139/live/bfgd/4200000135.m3u8
+
+OK	1710	教育	CETV1	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
+
+OK	4714	教育	CETV1	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
+
+OK	372	教育	CETV1	4/6	65536B TS	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m3u8
+
+FAIL	76	教育	CETV1	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/cetv1hd.m3u8
+
+FAIL	48	教育	CETV1	6/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cetv1hd.m3u8
+
+OK	337	教育	CETV2	1/3	65536B TS	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8
+
+OK	479	教育	CETV2	2/3	65536B TS	http://8.138.7.223/so/tool/live/20261201111421_00025.m3u8
+
+OK	700	教育	CETV2	3/3	65536B TS	http://61.138.99.166:10080/hls/18/index.m3u8
+
+OK	2260	教育	CETV3	1/4	65536B TS	http://198.204.228.26/live/cetv3.m3u8
+
+OK	2775	教育	CETV3	2/4	65536B TS	http://107.150.60.122/live/cetv3.m3u8
+
+OK	1815	教育	CETV3	3/4	65536B TS	http://192.151.150.154/live/cetv3.m3u8
+
+OK	1979	教育	CETV3	4/4	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+
+OK	963	教育	CETV4	1/6	65536B TS	http://183.11.239.36:808/hls/79/index.m3u8
+
+OK	700	教育	CETV4	2/6	65536B TS	http://61.138.99.166:10080/hls/19/index.m3u8
+
+OK	372	教育	CETV4	3/6	65536B TS	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8
+
+OK	400	教育	CETV4	4/6	65536B TS	http://8.138.7.223/so/tool/live/20261201111421_00026.m3u8
+
+OK	2618	教育	CETV4	5/6	65536B TS	http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=20261216160254a472d1e16a684cbd89bb3232bd3698be&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261216160254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261216160254&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c9aa6453efd703bc47abf59f78a6cd33
+
+FAIL	64	教育	CETV4	6/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/cetv4.m3u8
+
+OK	350	河北	河北荆门公共	1/1	24628B TS	http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
+
+OK	314	河北	河北荆门教育	1/1	24628B TS	http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
+
+OK	465	河北	河北荆门新闻	1/1	65536B TS	http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
+
+OK	8907	河北	河北衡山	1/1	65536B TS	http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
+
+OK	761	山西	古县综合	1/2	65536B TS	https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
+
+OK	642	山西	古县综合	2/2	65536B TS	https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
+
+OK	732	山西	定襄综合	1/1	65536B TS	http://lbyzztfe.live.sxmty.com:80/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8
+
+OK	807	山西	山西怀仁综合	1/1	65536B TS	http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
+
+OK	773	山西	怀仁综合	1/1	65536B TS	http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd
+
+OK	959	内蒙古	内蒙古可克达拉综合	1/1	65536B TS	http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8
+
+OK	618	辽宁	朝阳新闻综合	1/1	65536B TS	http://120.76.248.139/live/bfgd/4200000282.m3u8
+
+OK	3013	辽宁	辽宁之声	1/1	65536B TS	https://satellitepull.cnr.cn/live/wxlnzhgb/playlist.m3u8
+
+OK	2527	辽宁	辽宁乡村广播	1/1	65536B TS	https://satellitepull.cnr.cn/live/wxlnxcgb/playlist.m3u8
+
+OK	2428	辽宁	辽宁交通广播	1/1	65536B TS	https://satellitepull.cnr.cn/live/wxlnjtgb/playlist.m3u8
+
+OK	549	辽宁	辽宁教育青少	1/1	65536B TS	http://120.76.248.139/live/bfgd/4200000075.m3u8
+
+OK	3885	辽宁	辽宁经典广播	1/1	65536B TS	https://satellitepull.cnr.cn/live/wxlnwygb/playlist.m3u8
+
+OK	3356	辽宁	辽宁经济广播	1/1	65536B TS	https://satellitepull.cnr.cn/live/wxlnjjtb/playlist.m3u8
+
+OK	357	吉林	东丰综合	1/1	65536B TS	http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
+
+OK	838	吉林	九台综合	1/2	65536B TS	http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+
+OK	712	吉林	九台综合	2/2	65536B TS	http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
+
+OK	189	吉林	吉林东丰综合	1/1	65536B TS	http://stream5.jlntv.cn/df/sd/live.m3u8
+
+OK	266	吉林	吉林东辽综合	1/1	65536B TS	http://stream5.jlntv.cn/dl/sd/live.m3u8
+
+OK	285	吉林	吉林桦甸综合	1/1	65536B TS	http://stream10.jlntv.cn/huadian/sd/live.m3u8
+
+OK	354	吉林	吉林永吉综合频道	1/1	65536B TS	http://stream10.jlntv.cn/yongji/sd/live.m3u8
+
+OK	203	吉林	吉林江源综合	1/1	65536B TS	http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8
+
+OK	359	吉林	吉林汪清综合	1/1	65536B TS	http://stream5.jlntv.cn/wq/sd/live.m3u8
+
+OK	497	吉林	吉林白山公共	1/1	65536B TS	http://stream8.jlntv.cn/baishan2/playlist.m3u8
+
+OK	365	吉林	吉林辉南新闻综合	1/1	65536B TS	http://stream5.jlntv.cn/hn/sd/live.m3u8
+
+OK	259	吉林	吉林通化县综合	1/1	65536B TS	http://stream5.jlntv.cn/thx/sd/live.m3u8
+
+OK	279	吉林	吉林长白山电视台	1/1	65536B TS	http://stream8.jlntv.cn/cbstv/sd/live.m3u8
+
+OK	286	吉林	吉林靖宇综合	1/1	65536B TS	http://stream8.jlntv.cn/jytv/sd/live.m3u8
+
+OK	342	吉林	吉林龙井综合	1/1	65536B TS	http://stream8.jlntv.cn/ljtv/sd/live.m3u8
+
+OK	484	吉林	德惠综合	1/2	65536B TS	http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
+
+OK	729	吉林	德惠综合	2/2	65536B TS	http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?zjild
+
+OK	397	吉林	敦化一套	1/2	65536B TS	http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
+
+OK	621	吉林	敦化一套	2/2	65536B TS	http://stream8.jlntv.cn/dhtv/playlist.m3u8
+
+OK	273	吉林	松原公共	1/1	65536B TS	http://stream8.jlntv.cn/sytv2/sd/live.m3u8
+
+OK	231	吉林	桦甸综合	1/1	65536B TS	http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
+
+OK	163	吉林	汪清综合	1/1	65536B TS	http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild
+
+OK	190	吉林	珲春新闻综合	1/1	65536B TS	http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
+
+OK	96	吉林	珲春综合	1/1	65536B TS	http://stream8.jlntv.cn/hctv/sd/live.m3u8
+
+OK	307	吉林	白山公共	1/1	65536B TS	http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
+
+OK	98	吉林	辉南新闻综合	1/1	65536B TS	http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
+
+OK	111	吉林	通化县综合	1/1	65536B TS	http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
+
+OK	140	吉林	长白山电视台	1/1	65536B TS	http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
+
+OK	91	吉林	靖宇综合	1/1	65536B TS	http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
+
+OK	166	吉林	龙井综合	1/1	65536B TS	http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
+
+OK	2338	黑龙江	七台河新闻综合	1/1	65536B TS	http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+
+OK	372	黑龙江	哈尔滨娱乐	1/1	23876B TS	http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild
+
+OK	605	黑龙江	哈尔滨影	1/1	65536B TS	http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+
+OK	594	黑龙江	哈尔滨新闻综合	1/1	65536B TS	http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+
+OK	534	黑龙江	哈尔滨生活	1/1	65536B TS	http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+
+OK	360	黑龙江	哈尔滨资讯	1/1	23876B TS	http://stream.hrbtv.net/zxpd/sd/live.m3u8
+
+OK	592	黑龙江	哈尔滨都市资讯	1/1	23876B TS	https://stream.hrbtv.net/zxpd/sd/live.m3u8
+
+FAIL	10653	黑龙江	黑龙江公共农业	1/1	manifest: SocketTimeoutException: timeout	https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8?zheild
+
+OK	148	黑龙江	黑龙江哈尔滨娱乐	1/1	23876B TS	http://stream.hrbtv.net/ylpd/sd/live.m3u8
+
+OK	395	黑龙江	黑龙江哈尔滨影视	1/1	65536B TS	http://stream.hrbtv.net/yspd/sd/live.m3u8
+
+OK	356	黑龙江	黑龙江哈尔滨新闻	1/1	65536B TS	http://stream.hrbtv.net/xwzh/sd/live.m3u8
+
+OK	423	黑龙江	黑龙江哈尔滨生活	1/1	65536B TS	http://stream.hrbtv.net/shpd/sd/live.m3u8
+
+OK	9004	黑龙江	黑龙江影	1/1	65536B TS	https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild
+
+OK	12135	黑龙江	黑龙江文体	1/1	65536B TS	https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8?zheild
+
+OK	10295	黑龙江	黑龙江新闻法治	1/1	65536B TS	https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8?zheild
+
+OK	694	江苏	句容党建频道	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?zjiangsd
+
+OK	694	江苏	句容影院频道	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd
+
+OK	751	江苏	句容新闻综合	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd
+
+OK	637	江苏	句容生活频道	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?zjiangsd
+
+OK	382	江苏	徐州公共频道	1/1	65536B TS	http://stream3.huaihai.tv/xz4t/sd/live.m3u8
+
+OK	455	江苏	徐州文艺影视	1/1	65536B TS	http://stream3.huaihai.tv/xz3t/sd/live.m3u8
+
+OK	613	江苏	徐州新闻综合	1/1	65536B TS	http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8
+
+OK	481	江苏	徐州经济生活	1/1	65536B TS	http://stream3.huaihai.tv/xz2t/sd/live.m3u8
+
+FAIL	611	江苏	无锡移动电视	1/1	segment: SSLHandshakeException: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.	http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
+
+OK	83	江苏	江苏句容党建频道	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8
+
+OK	67	江苏	江苏句容影视	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
+
+OK	153	江苏	江苏句容新闻综合	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
+
+OK	218	江苏	江苏句容生活	1/1	65536B TS	http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
+
+OK	293	江苏	江苏新沂新闻频道	1/1	24628B TS	http://live.xysrmt.cn/xwzh/sd/live.m3u8
+
+OK	284	江苏	江苏新沂生活频道	1/1	24628B TS	http://live.xysrmt.cn/shpd/sd/live.m3u8
+
+OK	672	江苏	江苏靖江新闻综合	1/1	65536B TS	http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
+
+OK	369	江苏	镇江二套社会民生	1/1	65536B TS	http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+
+OK	324	江苏	镇江新闻综合	1/2	65536B TS	http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+
+OK	500	江苏	镇江新闻综合	2/2	65536B TS	http://cm-wshls.homecdn.com/live/2aa50.m3u8
+
+OK	715	浙江	上虞文化	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
+
+OK	692	浙江	上虞文化影院	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+
+OK	571	浙江	上虞文化影院	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
+
+OK	496	浙江	上虞新商都	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
+
+OK	444	浙江	上虞新商都	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+
+OK	329	浙江	上虞新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+
+OK	348	浙江	上虞新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
+
+OK	345	浙江	上虞综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?
+
+OK	312	浙江	余姚姚江文化	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
+
+OK	290	浙江	余姚姚江文化	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+
+OK	302	浙江	余姚新闻综合	1/3	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
+
+OK	301	浙江	余姚新闻综合	2/3	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+
+OK	380	浙江	余姚新闻综合	3/3	65536B TS	https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+
+OK	360	浙江	余杭未来E	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+
+OK	261	浙江	余杭未来E频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+
+OK	256	浙江	余杭综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
+
+OK	239	浙江	余杭综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
+
+OK	443	浙江	平湖新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
+
+OK	425	浙江	平湖新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
+
+OK	307	浙江	平湖新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+
+OK	321	浙江	平湖民生	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?
+
+OK	303	浙江	平湖民生休闲	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
+
+OK	402	浙江	平湖民生休闲	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed
+
+OK	431	浙江	开化公园	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
+
+OK	333	浙江	开化国家公园	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+
+OK	341	浙江	开化新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?
+
+OK	334	浙江	开化新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+
+OK	278	浙江	洞头综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
+
+OK	261	浙江	洞头综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
+
+OK	301	浙江	浙江休闲台	1/1	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
+
+OK	304	浙江	浙江公共新闻	1/2	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+
+OK	313	浙江	浙江公共新闻	2/2	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+
+OK	344	浙江	浙江国际	1/2	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+
+OK	365	浙江	浙江国际	2/2	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+
+OK	301	浙江	浙江宁波余姚生活	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+
+OK	354	浙江	浙江少儿	1/2	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
+
+OK	410	浙江	浙江少儿	2/2	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+
+OK	410	浙江	浙江教科	1/1	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+
+OK	338	浙江	浙江教科影视	1/1	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+
+OK	357	浙江	浙江教科影院	1/1	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+
+OK	406	浙江	浙江教育	1/1	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+
+OK	381	浙江	浙江数码时代	1/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+
+OK	332	浙江	浙江数码时代	2/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+
+OK	318	浙江	浙江数码时代	3/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
+
+OK	346	浙江	浙江文成二套	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
+
+OK	303	浙江	浙江新闻	1/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
+
+OK	455	浙江	浙江新闻	2/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
+
+OK	348	浙江	浙江新闻	3/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+
+OK	306	浙江	浙江杭州余杭平安	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
+
+OK	349	浙江	浙江杭州萧山综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
+
+OK	384	浙江	浙江民生	1/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+
+OK	388	浙江	浙江民生	2/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+
+OK	350	浙江	浙江民生	3/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
+
+OK	429	浙江	浙江经济	1/4	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?
+
+OK	328	浙江	浙江经济	2/4	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+
+OK	467	浙江	浙江经济	3/4	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
+
+OK	488	浙江	浙江经济	4/4	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+
+OK	469	浙江	浙江经济生活	1/2	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+
+FAIL	150778	浙江	浙江经济生活	2/2	segment: ConnectException: failed to connect to ls-hw-ot.qtfm.cn/2409:8087:5730:14:1000::4a (port 80) after 8000ms: connect failed: ENETUNREACH (Network is unreachable)	http://ls.qingting.fm/live/1099.m3u8
+
+OK	455	浙江	浙江经视	1/1	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
+
+OK	460	浙江	浙江舟山嵊泗综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
+
+OK	560	浙江	浙江衢州龙游生活	1/1	65536B TS	https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+
+OK	448	浙江	浙江衢州龙游综合	1/1	65536B TS	https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+
+OK	350	浙江	浙江诸暨新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+
+OK	336	浙江	浙江金华东阳综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+
+OK	372	浙江	浙江钱江	1/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+
+OK	336	浙江	浙江钱江	2/3	65536B TS	http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+
+OK	321	浙江	浙江钱江	3/3	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
+
+OK	330	浙江	浙江钱江都市	1/2	65536B TS	http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
+
+OK	318	浙江	浙江钱江都市	2/2	65536B TS	http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
+
+OK	454	浙江	湖州文化娱乐	1/1	65536B TS	http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
+
+OK	505	浙江	湖州新闻综合	1/1	65536B TS	http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+
+OK	366	浙江	湖州长兴综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8
+
+OK	1099	浙江	绍兴公共	1/2	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?zzhed
+
+OK	1065	浙江	绍兴公共	2/2	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+
+OK	938	浙江	绍兴文化	1/1	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed?
+
+OK	967	浙江	绍兴文化影视	1/1	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+
+OK	828	浙江	绍兴文化影院	1/1	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
+
+OK	848	浙江	绍兴新闻	1/1	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed?
+
+OK	834	浙江	绍兴新闻综合	1/4	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
+
+OK	838	浙江	绍兴新闻综合	2/4	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed
+
+OK	838	浙江	绍兴新闻综合	3/4	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
+
+OK	922	浙江	绍兴新闻综合	4/4	65536B TS	http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed
+
+OK	260	浙江	苍南新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?
+
+OK	227	浙江	苍南新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+
+OK	324	浙江	萧山新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?
+
+OK	322	浙江	萧山新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+
+OK	322	浙江	萧山新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
+
+OK	296	浙江	萧山生活频道	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
+
+OK	246	浙江	萧山生活频道	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+
+OK	301	浙江	诸暨新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+
+OK	358	浙江	象山新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
+
+OK	360	浙江	象山新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+
+FAIL	5858	安徽	亳州农村	1/1	manifest: HTTP 404	http://zbbf2.ahbztv.com/live/418.m3u8
+
+OK	2932	安徽	亳州新闻	1/1	65536B TS	http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+
+OK	495	安徽	固镇新闻	1/1	65536B TS	http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd
+
+OK	506	安徽	安徽固镇影视	1/1	65536B TS	http://www.guzhenm.com:7004/hls/hd-live.m3u8
+
+OK	436	安徽	安徽固镇新闻	1/1	65536B TS	http://www.guzhenm.com:7001/hls/hd-live.m3u8
+
+OK	663	安徽	安徽灵璧综合	1/1	65536B TS	http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
+
+OK	646	安徽	灵璧综合	1/1	65536B TS	http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8?zanhd
+
+OK	563	福建	云霄综合	1/1	65536B TS	http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
+
+OK	515	福建	福建云霄综合	1/1	65536B TS	http://live.zzyxxw.com:85/live/xwzh.m3u8
+
+OK	696	福建	福建福州少儿	1/1	65536B TS	http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+
+OK	516	福建	福建福州新闻	1/1	65536B TS	http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+
+OK	670	福建	福建福州生活	1/1	65536B TS	http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+
+OK	582	山东	山东烟台公共	1/1	65536B TS	http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8
+
+OK	509	山东	山东烟台影视频道	1/1	65536B TS	http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8
+
+OK	360	山东	山东烟台新闻综合	1/1	65536B TS	http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8
+
+OK	353	山东	山东烟台经济科技	1/1	65536B TS	http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8
+
+OK	1151	山东	济南历下融媒1	1/1	65536B TS	https://jsylivealone302.iqilu.com:443/lixia/lixia_tv01/index.m3u8
+
+OK	811	山东	济南历下融媒2	1/1	65536B TS	https://jsylivealone302.iqilu.com:443/lixia/lixia_tv02/index.m3u8
+
+OK	455	山东	济南历下融媒3	1/1	65536B TS	https://jsylivealone302.iqilu.com:443/lixia/lixia_tv03/index.m3u8
+
+OK	991	山东	济南历下融媒4	1/1	65536B TS	https://jsylivealone302.iqilu.com:443/lixia/lixia_tv04/index.m3u8
+
+OK	304	山东	烟台公共	1/1	65536B TS	http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8?shandd
+
+OK	295	山东	烟台新闻综合	1/1	65536B TS	http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8?shandd
+
+OK	282	山东	烟台经济科技	1/1	65536B TS	http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8?shandd
+
+OK	9176	山东	菏泽新闻综合	1/1	65536B TS	http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd
+
+OK	10744	山东	菏泽经济生活	1/1	65536B TS	http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd
+
+OK	655	河南	平顶山公共	1/1	65536B TS	http://live.dxhmt.cn:9080/13781808226/fd44664050dc4e8c8b1157e869721c0e.m3u8
+
+OK	623	河南	平顶山城市	1/1	65536B TS	http://live.dxhmt.cn:9080/13781808226/9cd43fb472b04787970623e77ae58199.m3u8
+
+OK	388	河南	平顶山新闻	1/1	65536B TS	http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8
+
+OK	360	河南	永城综合	1/1	65536B TS	http://live.dxhmt.cn:9081/tv/11481-1.m3u8
+
+OK	546	河南	河南上街电视台	1/1	65536B TS	http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+
+OK	462	河南	河南延津综合	1/1	65536B TS	http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
+
+OK	290	河南	河南新野综合	1/2	65536B TS	http://live.dxhmt.cn:9081/tv/11329-1.m3u8
+
+OK	385	河南	河南新野综合	2/2	65536B TS	http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+
+OK	352	河南	河南永城新闻	1/1	65536B TS	http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+
+OK	1017	河南	河南焦作公共	1/1	65536B TS	http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8
+
+OK	1036	河南	河南焦作综合	1/1	65536B TS	http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8
+
+OK	404	河南	河南睛彩中原	1/1	65536B TS	http://live.dxhmt.cn:9080/19903718786/854deb36f8db4c9098cad18cc35bd632.m3u8
+
+OK	351	河南	河南移动戏曲	1/1	65536B TS	http://live.dxhmt.cn:9080/19903718786/a9aab4c5eef74da18d684c75c6dd7e10.m3u8
+
+OK	387	河南	河南范县新闻综合	1/1	65536B TS	http://live.dxhmt.cn:9080/13603832636/13abd3089d9c47058fe34c49a6182981.m3u8
+
+OK	14045	河南	河南鹤岗新闻综合	1/1	65536B TS	http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
+
+OK	362	湖北	江夏	1/1	65536B TS	http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8
+
+OK	347	湖北	江夏新闻综合	1/1	65536B TS	http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+
+OK	330	湖北	湖北江夏新闻综合	1/1	65536B TS	http://59.175.226.142:280/gb28181/xwzh.m3u8
+
+OK	303	湖北	荆门	1/1	65536B TS	http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd
+
+OK	2298	湖南	湖南湘潭新闻综合	1/1	65536B TS	http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund
+
+OK	3479	湖南	湖南湘潭综合	1/1	65536B TS	http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
+
+OK	389	广东	南国都市频道	1/1	65536B TS	http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+
+OK	1900	广东	广东体育	1/1	65536B TS	http://183.11.239.36:808/hls/2/index.m3u8
+
+OK	2983	广东	广东新闻	1/1	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
+
+OK	2388	广东	广东民生	1/1	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
+
+OK	3301	广东	广东珠江	1/2	65536B TS	http://r.jdshipin.com/sE5vO
+
+OK	2435	广东	广东珠江	2/2	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+
+OK	347	广东	广州南国都市频道	1/1	65536B TS	https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
+
+OK	416	广东	广州电视台新闻频道	1/1	65536B TS	https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230
+
+OK	387	广东	广州电视台综合频道	1/1	65536B TS	https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86
+
+FAIL	350	广东	广州综合	1/5	manifest: HTTP 403	https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+
+OK	2144	广东	广州综合	2/5	65536B TS	http://r.jdshipin.com/iR6Gq
+
+OK	294	广东	广州综合	3/5	65536B TS	http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+
+OK	230	广东	广州综合	4/5	65536B TS	https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
+
+OK	165	广东	广州综合	5/5	65536B TS	https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
+
+OK	2236	广西	南宁都市生活	1/1	65536B TS	http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+
+FAIL	162720	重庆	重庆万载综合	1/2	segment: ConnectException: failed to connect to ls-hw-ot.qtfm.cn/2409:8087:5730:14:1000::4a (port 80) after 8000ms: connect failed: ENETUNREACH (Network is unreachable)	http://ls.qingting.fm/live/273.m3u8
+
+OK	2944	重庆	重庆万载综合	2/2	65536B TS	http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
+
+OK	423	重庆	重庆新闻	1/1	18048B TS	http://stream3.xiancity.cn/5/sd/live.m3u8
+
+OK	544	重庆	重庆汽摩	1/1	65536B TS	http://120.76.248.139/live/bfgd/4200000168.m3u8
+
+OK	3371	四川	四川巴中综合	1/1	65536B TS	http://ocj2.kksmg.com/ocj1/ocj1.m3u8
+
+OK	555	四川	四川松潘新闻综合	1/1	65536B TS	http://live.spccmc.com:90/live/spxwzh.m3u8
+
+OK	340	四川	四川科教	1/1	65536B TS	http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
+
+OK	1363	四川	四川营山电视台	1/1	65536B TS	http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
+
+OK	636	四川	四川黑水新闻综合	1/1	65536B TS	http://live.schstv.com:90/live/xwzh.m3u8
+
+OK	668	四川	广元公共	1/1	65536B TS	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
+
+OK	494	四川	广元综合	1/1	65536B TS	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+
+OK	617	四川	广安公共	1/1	65536B TS	http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
+
+OK	564	四川	广安综合	1/1	65536B TS	http://live1.gatv.com.cn:85/live/XWZH.m3u8
+
+OK	360	贵州	毕节七星关电视台	1/1	65536B TS	https://live.us.sinaimg.cn/001LSU8Gjx07KMe2Cb6L070d010007wB0k01.m3u8
+
+OK	779	云南	云南文山州公共	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8
+
+OK	624	云南	云南文山州新闻综合	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
+
+OK	555	云南	云南文山市电视台	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel17/playlist.m3u8
+
+OK	551	云南	云南砚山频道	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8
+
+OK	673	甘肃	金川乡村	1/2	65536B TS	http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
+
+OK	394	甘肃	金川乡村	2/2	65536B TS	http://live.jinchuanrmt.com:90/live/jcxc.m3u8
+
+OK	409	甘肃	金川新闻综合	1/3	65536B TS	http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
+
+OK	466	甘肃	金川新闻综合	2/3	65536B TS	http://live.jinchuanrmt.com:90/live/zhxw.m3u8
+
+OK	457	甘肃	金川新闻综合	3/3	65536B TS	http://139.203.180.9:90/live/zhxw.m3u8
+
+FAIL	752	新疆	五师双河影视	1/1	manifest: HTTP 404	http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8
+
+OK	437	新疆	五师双河综合	1/1	65536B TS	http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
+
+OK	551	新疆	兵团五师双河新闻综合	1/1	65536B TS	https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
+
+OK	1882	新疆	兵团八师石河子新闻综合	1/1	65536B TS	http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+
+OK	715	新疆	兵团十四师昆玉综合	1/1	65536B TS	http://test5.btzx.com.cn/live/14TV.stream/playlist.m3u8
+
+OK	706	新疆	兵团可克达拉综合	1/1	65536B TS	http://test5.btzx.com.cn:80/live/kkdl.stream/playlist.m3u8
+
+OK	378	新疆	福海汉语综合	1/1	23688B TS	http://222.81.86.42:8060/hls/ch3/ch3.m3u8
+
+OK	434	新疆	福海维语综合	1/1	65536B TS	http://222.81.86.42:8060/hls/ch4/ch4.m3u8
+
+OK	946	其他	万州三峡移民	1/2	65536B TS	http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
+
+OK	516	其他	万州三峡移民	2/2	65536B TS	http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8?zzhongqd
+
+OK	718	其他	万荣综合	1/1	65536B TS	http://60.222.246.220:19433/hls1.m3u8
+
+OK	4692	其他	世界地理	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+
+OK	2955	其他	世界地理	2/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
+
+OK	434	其他	世界地理	3/6	65536B TS	http://120.76.248.139/live/bfgd/4200000177.m3u8
+
+OK	2683	其他	世界地理	4/6	65536B TS	http://192.151.150.154/live/sjdl.m3u8
+
+FAIL	33	其他	世界地理	5/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/sjdl.m3u8
+
+OK	2053	其他	世界地理	6/6	65536B TS	http://173.208.212.130:8181/1080p/sjdl.m3u8
+
+OK	606	其他	丘北电视台	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel14/playlist.m3u8
+
+OK	395	其他	中国蓝新闻	1/1	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+
+OK	374	其他	之江纪录	1/2	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+
+OK	259	其他	之江纪录	2/2	65536B TS	https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+
+OK	504	其他	乐至综合	1/2	65536B TS	http://175.155.106.72:89/live1/live1.m3u8?zsicd
+
+OK	577	其他	乐至综合	2/2	65536B TS	http://175.155.106.72:89/live1/live1.m3u8
+
+OK	332	其他	云和新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+
+OK	369	其他	六师五家渠综合	1/1	65536B TS	https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+
+OK	269	其他	兰溪新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
+
+OK	218	其他	兰溪新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+
+OK	275	其他	兰溪新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
+
+OK	1824	其他	兵器科技	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+
+OK	3675	其他	兵器科技	2/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
+
+OK	2682	其他	兵器科技	3/6	65536B TS	http://192.151.150.154/live/gfjs.m3u8
+
+FAIL	31	其他	兵器科技	4/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/gfjs.m3u8
+
+OK	1897	其他	兵器科技	5/6	65536B TS	http://107.150.60.122/live/gfjs.m3u8
+
+OK	1780	其他	兵器科技	6/6	65536B TS	http://47.97.252.137:8088/daili/gfjs.m3u8?line=0
+
+OK	1952	其他	卫生健康	1/6	65536B TS	http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
+
+OK	2578	其他	卫生健康	2/6	65536B TS	http://198.204.228.26/live/wsjk.m3u8
+
+OK	2765	其他	卫生健康	3/6	65536B TS	http://173.208.212.130:8181/720p/wsjk.m3u8
+
+FAIL	37	其他	卫生健康	4/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/wsjk.m3u8
+
+OK	2537	其他	卫生健康	5/6	65536B TS	http://173.208.212.130:8181/1080p/wsjk.m3u8
+
+FAIL	48	其他	卫生健康	6/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/wsjk.m3u8
+
+OK	155	其他	双辽综合	1/2	65536B TS	http://stream5.jlntv.cn/sl/sd/live.m3u8
+
+OK	117	其他	双辽综合	2/2	65536B TS	http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
+
+OK	155	其他	双阳综合	1/2	65536B TS	http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
+
+OK	210	其他	双阳综合	2/2	65536B TS	http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild
+
+OK	1934	其他	发现之旅	1/5	65536B TS	http://192.151.150.154/live/fxzl.m3u8
+
+OK	3141	其他	发现之旅	2/5	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+
+OK	2339	其他	发现之旅	3/5	65536B TS	http://198.204.228.26/live/fxzl.m3u8
+
+OK	4213	其他	发现之旅	4/5	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl
+
+OK	1060	其他	发现之旅	5/5	65536B TS	http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612161402473709617350074bb2a203681189cb1f63&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261216140247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261216140247&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4b3d9319f56351ec34f568ec5a01b8ed
+
+OK	819	其他	夹江新闻综合	1/1	65536B TS	http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8
+
+OK	524	其他	奎屯汉语综合	1/1	65536B TS	http://218.84.12.186:8001/hls/main/playlist.m3u8
+
+OK	2527	其他	女性时尚	1/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
+
+OK	1991	其他	女性时尚	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
+
+OK	1330	其他	女性时尚	3/6	65536B TS	http://183.11.239.36:808/hls/12/index.m3u8
+
+OK	419	其他	女性时尚	4/6	65536B TS	http://120.76.248.139/live/bfgd/4200000176.m3u8
+
+FAIL	32	其他	女性时尚	5/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/nxss.m3u8
+
+OK	2088	其他	女性时尚	6/6	65536B TS	http://107.150.60.122/live/nxss.m3u8
+
+OK	182	其他	嵊州新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?
+
+OK	224	其他	嵊州新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+
+OK	207	其他	嵊州新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+
+OK	261	其他	庆元综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+
+OK	3284	其他	怀旧剧场	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+
+OK	4282	其他	怀旧剧场	2/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
+
+OK	395	其他	怀旧剧场	3/6	65536B TS	http://183.11.239.36:808/hls/92/index.m3u8
+
+OK	2133	其他	怀旧剧场	4/6	65536B TS	http://107.150.60.122/live/hjjc.m3u8
+
+OK	3199	其他	怀旧剧场	5/6	65536B TS	http://47.97.252.137:8088/daili/hjjc.m3u8?line=0
+
+OK	2219	其他	怀旧剧场	6/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/hjjc.m3u8?auth=test20251009
+
+OK	5084	其他	文化精品	1/2	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+
+OK	2676	其他	文化精品	2/2	65536B TS	http://107.150.60.122/live/ysjp.m3u8
+
+OK	195	其他	文成综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+
+OK	255	其他	新昌休闲影视	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+
+OK	253	其他	新昌新闻綜合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
+
+OK	2645	其他	旺苍新闻综合	1/1	65536B TS	http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
+
+OK	194	其他	普陀新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?
+
+OK	278	其他	普陀新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed
+
+OK	242	其他	普陀新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+
+OK	510	其他	松潘新闻综合	1/1	65536B TS	http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
+
+OK	273	其他	松阳综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+
+OK	824	其他	枣强综合	1/1	65536B TS	http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8
+
+OK	174	其他	柳河综合	1/2	65536B TS	http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
+
+OK	220	其他	柳河综合	2/2	65536B TS	http://stream5.jlntv.cn/lh/sd/live.m3u8
+
+OK	312	其他	梨园	1/1	65536B TS	http://live.dxhmt.cn:9080/19903718786/3159ec673c114135816d45dd52ad7396.m3u8
+
+OK	264	其他	武义新闻综合	1/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
+
+OK	208	其他	武义新闻综合	2/2	65536B TS	http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+
+OK	266	其他	武术世界	1/1	65536B TS	http://live.dxhmt.cn:9080/live/yshnpre.m3u8
+
+OK	779	其他	武进新闻	1/1	65536B TS	https://live.wjyanghu.com/live/CH1.m3u8
+
+OK	651	其他	武进生活	1/1	65536B TS	https://live.wjyanghu.com/live/CH2.m3u8
+
+OK	608	其他	武进生活频道	1/1	65536B TS	https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd
+
+OK	246	其他	永嘉新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
+
+OK	422	其他	江津新闻	1/1	65536B TS	http://222.179.155.21:1935/ch1.m3u8
+
+OK	420	其他	江津新闻综合	1/1	65536B TS	http://222.179.155.21:1935/ch1.m3u8?zzhongqd
+
+OK	1320	其他	江津经济生活	1/1	65536B TS	http://222.179.155.21:1935/ch0.m3u8
+
+OK	11263	其他	泸县新闻综合	1/2	65536B TS	http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd
+
+OK	1361	其他	泸县新闻综合	2/2	65536B TS	http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+
+OK	8308	其他	津南一套	1/1	65536B TS	http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+
+OK	510	其他	璧山综合	1/1	65536B TS	http://222.179.42.129:8181/hls1.m3u8
+
+OK	211	其他	田电视台	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+
+OK	791	其他	电视指南	1/6	65536B TS	http://183.11.239.36:808/hls/13/index.m3u8
+
+FAIL	33	其他	电视指南	2/6	manifest: ConnectException: failed to connect to sagrad.org/204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://sagrad.org:8181/3m1080p/dszn.m3u8
+
+OK	2752	其他	电视指南	3/6	65536B TS	http://47.97.252.137:8088/daili/dszn.m3u8?line=0
+
+OK	5960	其他	电视指南	4/6	65536B TS	http://107.150.60.122/live/dszn.m3u8
+
+OK	3743	其他	电视指南	5/6	65536B TS	http://198.204.228.26/live/dszn.m3u8
+
+OK	3671	其他	电视指南	6/6	65536B TS	http://173.208.212.130:8181/1080p/dszn.m3u8
+
+OK	199	其他	磐石综合	1/2	65536B TS	http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
+
+OK	237	其他	磐石综合	2/2	65536B TS	http://stream5.jlntv.cn/ps/sd/live.m3u8
+
+OK	3062	其他	第一剧场	1/6	65536B TS	http://107.150.60.122/live/dyjc.m3u8
+
+OK	2101	其他	第一剧场	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+
+OK	3063	其他	第一剧场	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
+
+OK	437	其他	第一剧场	4/6	65536B TS	http://183.11.239.36:808/hls/98/index.m3u8
+
+OK	3041	其他	第一剧场	5/6	65536B TS	http://192.151.150.154/live/dyjc.m3u8
+
+OK	2165	其他	第一剧场	6/6	65536B TS	http://198.204.228.26/live/dyjc.m3u8
+
+OK	229	其他	缙云综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+
+OK	1332	其他	老故事	1/6	65536B TS	http://183.11.239.36:808/hls/26/index.m3u8
+
+FAIL	22	其他	老故事	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/lgs.m3u8
+
+OK	3289	其他	老故事	3/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/lgs.m3u8?auth=testpub
+
+OK	3541	其他	老故事	4/6	65536B TS	http://192.151.150.154/live/lgs.m3u8
+
+OK	374	其他	老故事	5/6	65536B TS	http://45.192.97.170:8880/play/1694.m3u8
+
+OK	4294	其他	老故事	6/6	65536B TS	http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=20261216140247bdd065fa4bc64ec4b956cd1ecf12e1bd&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261216140247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261216140247&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=820c1effd0c87a4a63be267fc9fd21d5
+
+OK	540	其他	舒兰新闻综合	1/2	65536B TS	http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
+
+OK	603	其他	舒兰新闻综合	2/2	65536B TS	http://stream8.jlntv.cn/shulan/sd/live.m3u8
+
+OK	613	其他	荣昌综合	1/2	65536B TS	http://183.64.181.25:40023/rongchang01.m3u8
+
+OK	547	其他	荣昌综合	2/2	65536B TS	http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd
+
+OK	246	其他	荥阳综合	1/2	65536B TS	http://live.dxhmt.cn:9081/tv/10182-1.m3u8
+
+OK	309	其他	荥阳综合	2/2	65536B TS	http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
+
+OK	557	其他	营山电视台	1/1	65536B TS	http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
+
+OK	401	其他	衢江新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
+
+OK	400	其他	衢江新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+
+OK	314	其他	遂昌综合频道	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
+
+OK	804	其他	闻喜综合	1/2	65536B TS	https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
+
+OK	914	其他	闻喜综合	2/2	65536B TS	https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8
+
+OK	879	其他	阳曲综合	1/2	65536B TS	https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd
+
+OK	865	其他	阳曲综合	2/2	65536B TS	https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8
+
+OK	347	其他	青田电视	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
+
+OK	3516	其他	风云剧场	1/6	65536B TS	http://173.208.212.130:8181/720p/fyjc.m3u8
+
+OK	1770	其他	风云剧场	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+
+OK	2821	其他	风云剧场	3/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
+
+OK	624	其他	风云剧场	4/6	65536B TS	http://183.11.239.36:808/hls/95/index.m3u8
+
+OK	573	其他	风云剧场	5/6	65536B TS	http://112.92.129.96:9898/hls/115/index.m3u8
+
+OK	2171	其他	风云剧场	6/6	65536B TS	http://47.97.252.137:8088/daili/fyjc.m3u8?line=0
+
+OK	3013	其他	风云足球	1/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
+
+OK	4381	其他	风云足球	2/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+
+OK	3509	其他	风云足球	3/6	65536B TS	https://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec9739f5ac1355ce54b47a928472.m3u8
+
+OK	3031	其他	风云足球	4/6	65536B TS	http://107.150.60.122/live/fyzq.m3u8
+
+OK	4748	其他	风云足球	5/6	65536B TS	http://173.208.212.130:8181/720p/fyzq.m3u8
+
+OK	2223	其他	风云足球	6/6	65536B TS	http://38.75.136.137:98/gslb/dsdqbv/fyzq.m3u8?auth=test20251009
+
+OK	1831	其他	风云音乐	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+
+OK	2754	其他	风云音乐	2/6	65536B TS	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
+
+OK	281	其他	风云音乐	3/6	65536B TS	http://183.11.239.36:808/hls/99/index.m3u8
+
+OK	437	其他	风云音乐	4/6	65536B TS	http://112.92.129.96:9898/hls/112/index.m3u8
+
+OK	1053	其他	风云音乐	5/6	65536B TS	http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
+
+OK	3136	其他	风云音乐	6/6	65536B TS	http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
+
+OK	1882	其他	高尔夫网球	1/6	65536B TS	http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+
+FAIL	24	其他	高尔夫网球	2/6	manifest: ConnectException: failed to connect to /204.12.221.218 (port 8181) after 8000ms: isConnected failed: ECONNREFUSED (Connection refused)	http://204.12.221.218:8181/3m1080p/gefwq.m3u8
+
+OK	2104	其他	高尔夫网球	3/6	65536B TS	http://107.150.60.122/live/gefwq.m3u8
+
+OK	2739	其他	高尔夫网球	4/6	65536B TS	http://173.208.212.130:8181/1080p/gefwq.m3u8
+
+OK	2187	其他	高尔夫网球	5/6	65536B TS	http://198.204.228.26/live/gefwq.m3u8
+
+OK	4058	其他	高尔夫网球	6/6	65536B TS	http://192.151.150.154/live/gefwq.m3u8
+
+OK	538	其他	麻栗坡电视台	1/1	65536B TS	http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel18/playlist.m3u8
+
+OK	307	其他	龙泉新闻	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?
+
+OK	287	其他	龙泉新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+
+OK	350	其他	龙游新闻综合	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+
+OK	332	其他	龙游生活娱乐	1/1	65536B TS	http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+
+#end
+

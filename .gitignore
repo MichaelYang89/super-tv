@@ -1,0 +1,36 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Signing material (never commit private keys)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Local task notes and browser profiles
+Task-*.md
+.chrome-profile/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.tmp
+*.swp
+*~

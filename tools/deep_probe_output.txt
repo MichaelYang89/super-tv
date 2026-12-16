@@ -1,0 +1,244 @@
+selected channels 73
+======== CCTV1 (1/3 deep-OK)
+  OK | guovin_gd.txt | CCTV-1 | http://198.204.228.26/live/cctv1hd.m3u8 | 1829ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV1 | http://58.57.40.22:9901/tsfile/live/0001_1.m3u8 | 237ms | <urlopen error timed out>
+  FAIL | imdazui.m3u | CCTV1 | http://play.kankanlive.com/live/1661761962676984.m3u8 | 346ms | timed out
+======== CCTV2 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV2 | https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8 | 315ms | seg 65536B TS ct=video/MP2T
+  OK | imdazui.m3u | CCTV2 | http://61.136.172.236:9901/tsfile/live/0002_1.m3u8 | 450ms | seg 65536B TS ct=application/octet-stream;charset=UTF-8
+  OK | guovin_gd.txt | CCTV-2 | http://107.150.60.122/live/cctv2hd.m3u8 | 1794ms | seg 65536B TS ct=video/mp2t
+======== CCTV3 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV3 | http://120.76.248.139/live/bfgd/4200000062.m3u8 | 229ms | seg 65536B TS ct=application/octet-stream
+  OK | imdazui.m3u | CCTV3 | http://gmxw.7766.org:808/hls/91/index.m3u8 | 568ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-3 | http://74.91.26.218:82/live/cctv3hd.m3u8 | 2434ms | seg 65536B TS ct=video/mp2t
+======== CCTV4 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV4 | https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8 | 92ms | seg 65536B TS ct=video/MP2T
+  OK | imdazui.m3u | CCTV4 | http://120.76.248.139/live/bfgd/4200000063.m3u8 | 120ms | seg 65536B TS ct=application/octet-stream
+  OK | imdazui.m3u | 4K南国都市频道 | http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4 | 135ms | seg 65536B TS ct=video/MP2T
+======== CCTV5 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV5 | http://183.11.239.36:808/hls/93/index.m3u8 | 119ms | seg 65536B TS ct=video/mp2t
+  OK | imdazui.m3u | CCTV5 | http://120.76.248.139/live/bfgd/4200000064.m3u8 | 119ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | CCTV-5 | http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub | 2268ms | seg 65536B TS ct=video/mp2t
+======== CCTV5+ (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV5+ | http://120.76.248.139/live/bfgd/4200000246.m3u8 | 117ms | seg 65536B TS ct=application/octet-stream
+  OK | imdazui.m3u | CCTV5+ | https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8 | 142ms | seg 65536B TS ct=video/MP2T
+  FAIL | imdazui.m3u | CCTV5+ | http://58.57.40.22:9901/tsfile/live/1005_1.m3u8 | 101ms | <urlopen error timed out>
+======== CCTV6 (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV6 | https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8 | 133ms | seg 65536B TS ct=video/MP2T
+  OK | guovin_gd.txt | CCTV-6 | http://69.30.245.50/live/cctv6.m3u8 | 2305ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV6 | http://58.57.40.22:9901/tsfile/live/1006_1.m3u8 | 108ms | <urlopen error timed out>
+======== CCTV7 (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV7 | https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8 | 116ms | seg 65536B TS ct=video/MP2T
+  OK | imdazui.m3u | CCTV7 | http://112.46.85.60:8009/hls/504/index.m3u8 | 389ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV7 | http://183.11.239.36:808/hls/25/index.m3u8 | 72ms | HTTP Error 404: Not Found
+======== CCTV8 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV8 | http://gmxw.7766.org:808/hls/96/index.m3u8 | 79ms | seg 65536B TS ct=video/mp2t
+  OK | imdazui.m3u | CCTV8 | http://183.11.239.36:808/hls/96/index.m3u8 | 1100ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-8 | http://74.91.26.218:82/live/cctv8hd.m3u8 | 2293ms | seg 65536B TS ct=video/mp2t
+======== CCTV9 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV9 | http://183.11.239.36:808/hls/27/index.m3u8 | 79ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-9 | http://192.151.150.154/live/cctv9hd.m3u8 | 2268ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-9 | http://74.91.26.218:82/live/cctv9hd.m3u8 | 2285ms | seg 65536B TS ct=video/mp2t
+======== CCTV10 (2/3 deep-OK)
+  OK | guovin_gd.txt | CCTV-10 | http://204.12.221.218:8181/3m1080p/cctv10.m3u8 | 2248ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-10 | http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009 | 2250ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV10 | http://58.57.40.22:9901/tsfile/live/1010_1.m3u8 | 64ms | <urlopen error timed out>
+======== CCTV11 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV11 | http://61.136.172.236:9901/tsfile/live/0011_1.m3u8 | 262ms | seg 65536B TS ct=application/octet-stream;charset=UTF-8
+  OK | guovin_gd.txt | CCTV-11 | http://204.12.221.218:8181/3m1080p/cctv11.m3u8 | 2318ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-11 | http://74.91.26.218:82/live/cctv11hd.m3u8 | 2986ms | seg 65536B TS ct=video/mp2t
+======== CCTV12 (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV12 | https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8 | 106ms | seg 65536B TS ct=video/MP2T
+  OK | guovin_gd.txt | CCTV-12 | http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009 | 2254ms | seg 65536B TS ct=video/mp2t
+  FAIL | guovin_gd.txt | CCTV-12 | http://74.91.26.218:82/live/cctv12hd.m3u8 | 2316ms | HTTP Error 502: Bad Gateway
+======== CCTV13 (3/3 deep-OK)
+  OK | guovin_gd.txt | CCTV-13 | http://120.76.248.139/live/bfgd/4200000067.m3u8 | 94ms | seg 65536B TS ct=application/octet-stream
+  OK | imdazui.m3u | CCTV13 | https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8 | 95ms | seg 65536B TS ct=video/MP2T
+  OK | imdazui.m3u | CCTV13 | https://event.pull.hebtv.com/jishi/cp1.m3u8 | 138ms | seg 65536B TS ct=video/mp2t
+======== CCTV14 (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV14 | https://event.pull.hebtv.com/jishi/cp2.m3u8 | 340ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-14 | http://74.91.26.218:82/live/cctv14hd.m3u8 | 2283ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV14 | http://58.57.40.22:9901/tsfile/live/1014_1.m3u8 | 53ms | <urlopen error timed out>
+======== CCTV15 (2/3 deep-OK)
+  OK | imdazui.m3u | CCTV15 | http://gmxw.7766.org:808/hls/102/index.m3u8 | 1085ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-15 | http://204.12.221.218:8181/3m1080p/cctv15.m3u8 | 2254ms | seg 65536B TS ct=video/mp2t
+  FAIL | imdazui.m3u | CCTV15 | http://58.57.40.22:9901/tsfile/live/1015_1.m3u8 | 61ms | <urlopen error timed out>
+======== CCTV16 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV16 | http://gmxw.7766.org:808/hls/169/index.m3u8 | 1090ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-16 | http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009 | 2160ms | seg 65536B TS ct=video/mp2t
+  OK | imdazui.m3u | CCTV16 | http://183.11.239.36:808/hls/169/index.m3u8 | 2355ms | seg 65536B TS ct=video/mp2t
+======== CCTV17 (3/3 deep-OK)
+  OK | imdazui.m3u | CCTV17 | https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8 | 151ms | seg 65536B TS ct=video/MP2T
+  OK | guovin_gd.txt | CCTV-17 | http://74.91.26.218:82/live/cctv17hd.m3u8 | 2535ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | CCTV-17 | http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009 | 3192ms | seg 65536B TS ct=video/mp2t
+======== 浙江卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 浙江卫视 | http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8 | 52ms | seg 65536B TS ct=video/MP2T
+  OK | imdazui.m3u | 浙江卫视 | https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8 | 56ms | seg 65536B TS ct=video/MP2T
+  OK | guovin_gd.txt | 浙江卫视 | http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub | 1741ms | seg 65536B TS ct=video/mp2t
+======== 江苏卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 江苏卫视 | http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009 | 2735ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 江苏卫视 | http://107.150.60.122/live/jswshd.m3u8 | 3946ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 江苏卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd | 5829ms | seg 65536B TS ct=video/mp2t
+======== 湖南卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 湖南卫视 | https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8 | 83ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 湖南卫视 | http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8 | 420ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 湖南卫视 | http://107.150.60.122/live/hnwshd.m3u8 | 1842ms | seg 65536B TS ct=video/mp2t
+======== 东方卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 东方卫视 | http://107.150.60.122/live/dfwshd.m3u8 | 2327ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 东方卫视 | http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009 | 2500ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 东方卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd | 3640ms | seg 65536B TS ct=video/mp2t
+======== 北京卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 北京卫视 | http://120.76.248.139/live/bfgd/4200000083.m3u8 | 103ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 北京卫视 | http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009 | 1722ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 北京卫视 | http://107.150.60.122/live/bjwshd.m3u8 | 1777ms | seg 65536B TS ct=video/mp2t
+======== 广东卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 广东卫视 | http://120.76.248.139/live/bfgd/4200000092.m3u8 | 85ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 广东卫视 | http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub | 1710ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 广东卫视 | http://107.150.60.122/live/gdwshd.m3u8 | 1883ms | seg 65536B TS ct=video/mp2t
+======== 深圳卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 深圳卫视 | http://120.76.248.139/live/bfgd/4200000100.m3u8 | 101ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 深圳卫视 | http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub | 2670ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 深圳卫视 | http://107.150.60.122/live/szwshd.m3u8 | 5505ms | seg 65536B TS ct=video/mp2t
+======== 山东卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 山东卫视 | http://120.76.248.139/live/bfgd/4200000099.m3u8 | 208ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 山东卫视 | http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub | 3133ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 山东卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd | 10371ms | seg 65536B TS ct=video/mp2t
+======== 安徽卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 安徽卫视 | http://198.204.228.26/live/ahwshd.m3u8 | 1919ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 安徽卫视 | http://204.12.221.218:8181/3m1080p/ahws.m3u8 | 1925ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 安徽卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd | 2689ms | seg 65536B TS ct=video/mp2t
+======== 四川卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 四川卫视 | http://107.150.60.122/live/scwshd.m3u8 | 4797ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 四川卫视 | http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub | 5399ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 四川卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd | 10152ms | seg 65536B TS ct=video/mp2t
+======== 湖北卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 湖北卫视 | http://120.76.248.139/live/bfgd/4200000102.m3u8 | 100ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 湖北卫视 | http://107.150.60.122/live/hbwshd.m3u8 | 2261ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 湖北卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd | 2985ms | seg 65536B TS ct=video/mp2t
+======== 河南卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 河南卫视 | http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub | 2215ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 河南卫视 | http://107.150.60.122/live/hawshd.m3u8 | 3542ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 河南卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd | 6999ms | seg 65536B TS ct=video/mp2t
+======== 河北卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 河北卫视 | http://120.76.248.139/live/bfgd/4200000108.m3u8 | 84ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 河北卫视 | https://event.pull.hebtv.com/live/live101.m3u8 | 187ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 河北卫视 | http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub | 1997ms | seg 65536B TS ct=video/mp2t
+======== 江西卫视 (2/2 deep-OK)
+  OK | guovin_gd.txt | 江西卫视 | http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0 | 61ms | seg 65536B TS ct=application/octet-stream; charset=UTF-8
+  OK | guovin_gd.txt | 江西卫视 | http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub | 6898ms | seg 65536B TS ct=video/mp2t
+======== 内蒙古卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 内蒙古卫视 | http://play1-qk.nmtv.cn/live/1769652018126032.m3u8 | 212ms | seg 65536B TS ct=video/MP2T
+  OK | guovin_gd.txt | 内蒙古卫视 | http://107.150.60.122/live/nmgws.m3u8 | 3865ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 内蒙古卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws | 6652ms | seg 65536B TS ct=video/mp2t
+======== 辽宁卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 辽宁卫视 | http://198.204.228.26/live/lnwshd.m3u8 | 3727ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 辽宁卫视 | http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub | 5241ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 辽宁卫视 | http://204.12.221.218:8181/3m1080p/lnws.m3u8 | 6727ms | seg 65536B TS ct=video/mp2t
+======== 吉林卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 吉林卫视 | http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub | 1675ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 吉林卫视 | http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0 | 2404ms | seg 65536B TS ct=application/octet-stream;charset=UTF-8
+  OK | guovin_gd.txt | 吉林卫视 | http://107.150.60.122/live/jlwshd.m3u8 | 6183ms | seg 65536B TS ct=video/mp2t
+======== 黑龙江卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 黑龙江卫视 | http://120.76.248.139/live/bfgd/4200000095.m3u8 | 79ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 黑龙江卫视 | http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub | 1764ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 黑龙江卫视 | http://107.150.60.122/live/hljwshd.m3u8 | 2835ms | seg 65536B TS ct=video/mp2t
+======== 天津卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 天津卫视 | http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub | 5409ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 天津卫视 | http://107.150.60.122/live/tjwshd.m3u8 | 5850ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 天津卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd | 9282ms | seg 65536B TS ct=video/mp2t
+======== 陕西卫视 (2/3 deep-OK)
+  OK | guovin_gd.txt | 陕西卫视 | http://107.150.60.122/live/snwshd.m3u8 | 4509ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 陕西卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd | 9686ms | seg 65536B TS ct=video/mp2t
+  FAIL | guovin_gd.txt | 陕西卫视 | http://192.151.150.154/live/snwshd.m3u8 | 5021ms | HTTP Error 502: Bad Gateway
+======== 云南卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 云南卫视 | http://120.76.248.139/live/bfgd/4200000482.m3u8 | 117ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 云南卫视 | http://192.151.150.154/live/ynwshd.m3u8 | 2595ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 云南卫视 | http://107.150.60.122/live/ynwshd.m3u8 | 4625ms | seg 65536B TS ct=video/mp2t
+======== 贵州卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 贵州卫视 | http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub | 1777ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 贵州卫视 | http://107.150.60.122/live/gzwshd.m3u8 | 1806ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 贵州卫视 | http://204.12.221.218:8181/3m1080p/gzws.m3u8 | 2386ms | seg 65536B TS ct=video/mp2t
+======== 广西卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 广西卫视 | http://120.76.248.139/live/bfgd/4200000116.m3u8 | 214ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 广西卫视 | http://107.150.60.122/live/gxwshd.m3u8 | 1789ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 广西卫视 | http://198.204.228.26/live/gxwshd.m3u8 | 2059ms | seg 65536B TS ct=video/mp2t
+======== 甘肃卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 甘肃卫视 | http://120.76.248.139/live/bfgd/4200000119.m3u8 | 98ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 甘肃卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd | 2765ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 甘肃卫视 | http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub | 4496ms | seg 65536B TS ct=video/mp2t
+======== 青海卫视 (2/2 deep-OK)
+  OK | guovin_gd.txt | 青海卫视 | http://120.76.248.139/live/bfgd/4200000111.m3u8 | 73ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 青海卫视 | http://107.150.60.122/live/qhws.m3u8 | 3482ms | seg 65536B TS ct=video/mp2t
+======== 新疆卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 新疆卫视 | http://198.204.228.26/live/xjws.m3u8 | 2971ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 新疆卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws | 4534ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 新疆卫视 | http://107.150.60.122/live/xjws.m3u8 | 7268ms | seg 65536B TS ct=video/mp2t
+======== 宁夏卫视 (2/2 deep-OK)
+  OK | guovin_gd.txt | 宁夏卫视 | http://198.204.228.26/live/nxws.m3u8 | 4188ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 宁夏卫视 | http://107.150.60.122/live/nxws.m3u8 | 4413ms | seg 65536B TS ct=video/mp2t
+======== 西藏卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 西藏卫视 | http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0 | 78ms | seg 65536B TS ct=application/octet-stream; charset=UTF-8
+  OK | guovin_gd.txt | 西藏卫视 | http://120.76.248.139/live/bfgd/4200000121.m3u8 | 90ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 西藏卫视 | http://107.150.60.122/live/xzws.m3u8 | 3898ms | seg 65536B TS ct=video/mp2t
+======== 海南卫视 (1/1 deep-OK)
+  OK | guovin_gd.txt | 海南卫视 | http://120.76.248.139/live/bfgd/4200000473.m3u8 | 104ms | seg 65536B TS ct=application/octet-stream
+======== 三沙卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 三沙卫视 | http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub | 3211ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 三沙卫视 | http://107.150.60.122/live/ssws.m3u8 | 7402ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 三沙卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws | 8721ms | seg 65536B TS ct=video/mp2t
+======== 大湾区卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 大湾区卫视 | http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub | 3616ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 大湾区卫视 | http://198.204.228.26/live/nfws.m3u8 | 4050ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 大湾区卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws | 7652ms | seg 65536B TS ct=video/mp2t
+======== 东南卫视 (3/3 deep-OK)
+  OK | guovin_gd.txt | 东南卫视 | http://120.76.248.139/live/bfgd/4200000483.m3u8 | 87ms | seg 65536B TS ct=application/octet-stream
+  OK | guovin_gd.txt | 东南卫视 | http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub | 1781ms | seg 65536B TS ct=video/mp2t
+  OK | guovin_gd.txt | 东南卫视 | http://107.150.60.122/live/dnwshd.m3u8 | 2116ms | seg 65536B TS ct=video/mp2t
+======== 山东教育卫视 (1/1 deep-OK)
+  OK | imdazui.m3u | 山东教育卫视 | http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8 | 4116ms | seg 65536B TS ct=video/MP2T
+======== 重庆新闻 (1/1 deep-OK)
+  OK | imdazui.m3u | 重庆重庆新闻 | http://stream3.xiancity.cn/5/sd/live.m3u8 | 190ms | seg 18048B TS ct=video/MP2T
+======== 广州电视台新闻频道 (1/1 deep-OK)
+  OK | imdazui.m3u | 广州电视台新闻频道 | https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230 | 116ms | seg 65536B TS ct=video/MP2T
+======== 广州电视台综合频道 (1/1 deep-OK)
+  OK | imdazui.m3u | 广州电视台综合频道 | https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86 | 141ms | seg 65536B TS ct=video/MP2T
+======== 福建福州新闻 (1/1 deep-OK)
+  OK | imdazui.m3u | 福建福州新闻 | http://live.zohi.tv/video/s10001-fztv-1/index.m3u8 | 140ms | seg 65536B TS ct=video/mp2t
+======== 河北荆门新闻 (1/1 deep-OK)
+  OK | imdazui.m3u | 河北荆门新闻 | http://stream.jmtv.com.cn/xwzh/sd/live.m3u8 | 120ms | seg 65536B TS ct=video/mp2t
+======== 湖北江夏新闻综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 湖北江夏新闻综合 | http://59.175.226.142:280/gb28181/xwzh.m3u8 | 132ms | seg 65536B TS ct=video/vnd.dlna.mpeg-tts
+======== 湖南湘潭新闻综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 湖南湘潭新闻综合 | http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund | 203ms | seg 65536B TS ct=video/MP2T
+======== 江苏句容新闻综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 江苏句容新闻综合 | http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8 | 239ms | seg 65536B TS ct=video/MP2T
+======== 黑龙江哈尔滨新闻 (1/1 deep-OK)
+  OK | imdazui.m3u | 黑龙江哈尔滨新闻 | http://stream.hrbtv.net/xwzh/sd/live.m3u8 | 109ms | seg 65536B TS ct=video/mp2t
+======== 吉林东丰综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 吉林东丰综合 | http://stream5.jlntv.cn/df/sd/live.m3u8 | 48ms | seg 65536B TS ct=video/mp2t
+======== 广东体育 (1/1 deep-OK)
+  OK | imdazui.m3u | 广东体育 | http://183.11.239.36:808/hls/2/index.m3u8 | 113ms | seg 65536B TS ct=video/mp2t
+======== 安徽灵璧综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 安徽灵璧综合 | http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8 | 107ms | seg 65536B TS ct=video/MP2T
+======== 大丰新闻 (0/1 deep-OK)
+  FAIL | imdazui.m3u | 大丰新闻 | http://dafeng-tv-hls.cm.jstv.com/dafeng-tv/dafengyt.m3u8 | 379ms | HTTP Error 404: Not Found
+======== 亳州新闻 (1/1 deep-OK)
+  OK | imdazui.m3u | 亳州新闻 | http://zbbf2.ahbztv.com/live/416.m3u8?zanhd | 601ms | seg 65536B TS ct=video/MP2T
+======== 定西综合 (0/2 deep-OK)
+  FAIL | imdazui.m3u | 定西综合 | https://play.kankanlive.com/live/1645679947087932.m3u8?zgand | 43ms | The read operation timed out
+  FAIL | imdazui.m3u | 定西综合 | https://play.kankanlive.com/live/1645679947087932.m3u8 | 59ms | The read operation timed out
+======== 福海汉语综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 福海汉语综合 | http://222.81.86.42:8060/hls/ch3/ch3.m3u8 | 154ms | seg 23688B TS ct=video/mp2t
+======== 甘肃古浪综合 (0/1 deep-OK)
+  FAIL | imdazui.m3u | 甘肃古浪综合 | https://play.kankanlive.com/live/1619400940821967.m3u8 | 74ms | The read operation timed out
+======== 广西南宁新闻综合 (0/1 deep-OK)
+  FAIL | imdazui.m3u | 广西南宁新闻综合 | http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8 | 149ms | timed out
+======== 河南新野综合 (2/2 deep-OK)
+  OK | imdazui.m3u | 河南新野综合 | http://live.dxhmt.cn:9081/tv/11329-1.m3u8 | 56ms | seg 65536B TS ct=video/mp2t
+  OK | imdazui.m3u | 河南 新野综合 | http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8 | 101ms | seg 65536B TS ct=video/mp2t
+======== 哈尔滨新闻综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 哈尔滨新闻综合 | http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild | 145ms | seg 65536B TS ct=video/mp2t
+======== 湖南湘潭公共 (0/1 deep-OK)
+  FAIL | imdazui.m3u | 湖南湘潭公共 | http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8 | 234ms | empty
+======== 江苏靖江新闻综合 (1/1 deep-OK)
+  OK | imdazui.m3u | 江苏靖江新闻综合 | http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8 | 166ms | seg 65536B TS ct=video/MP2T

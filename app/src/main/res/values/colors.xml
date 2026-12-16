@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#33D6FF</color>
+    <color name="panel_bg">#E60A0D14</color>
+    <color name="focus_bg">#1C64D8</color>
+    <color name="focus_bg_pressed">#0E47A1</color>
+</resources>

@@ -1,0 +1,278 @@
+total entries 4214
+testing 227 urls
+========== CCTV-1 (4/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV11 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476897.m3u8 | 957ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8 | 1075ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV12 | https://epg.pw/stream/aedb71e61961cd2a5a5b9a8a83b8ae489c9408e6b420593aecb92cc36de628fe.m3u8 | 1216ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV1 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476879.m3u8 | 2112ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV12 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv12 | 6173ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV11 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv11 | 6993ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-2 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV2 | http://cdn5.163189.xyz/163189/cctv2 | 1188ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV2 | http://204.12.221.218:8181/3m1080p/cctv2.m3u8 | 1953ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV2 | http://192.151.150.154/live/cctv2hd.m3u8 | 2066ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV2 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8 | 5263ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV2 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv2 | 5834ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+  [UNKNOWN] ccsh_full.m3u | 央视频道 | CCTV2 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476881.m3u8 | 8726ms | 200 application/vnd.apple.mpegurl
+========== CCTV-5 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV5 | https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8 | 315ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV5+ | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8 | 811ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV5 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476885.m3u8 | 1078ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV5 | http://74.91.26.218:82/live/cctv5hd.m3u8 | 923ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV5 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV5+ | https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p | 9669ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-5+ (1/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV5+ | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8 | 1945ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV5+ | http://74.91.26.218:82/live/cctv5p.m3u8 | 1543ms | 200 text/html; charset=UTF-8
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV5+ | http://192.151.150.154/live/cctv5p.m3u8 | 1981ms | 200 text/html; charset=UTF-8
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV5+ | http://74.91.26.218:82/live/cctv5phd.m3u8 | 2254ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV5+ | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV5+ | https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p | 5742ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-6 (5/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV6 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8 | 766ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV6 | http://198.204.228.26/live/cctv6hd.m3u8 | 1819ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV6 | http://173.208.234.146/live/cctv6.m3u8 | 2042ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV6 | https://epg.pw/stream/c2a78d34141bd7ad12b19b2ab7f3f60f2b8a4c3bdd5c573889aad5bc3b331fe1.m3u8 | 2803ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV6 | http://173.208.212.130:8181/720p/cctv6.m3u8 | 3322ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV6 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8 | 5025ms | HTTP Error 502: Bad Gateway
+========== CCTV-7 (4/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV7 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476891.m3u8 | 1781ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV7 | http://74.91.26.218:82/live/cctv7hd.m3u8 | 1962ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV7 | http://192.151.150.154/live/cctv7hd.m3u8 | 2014ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV7 | http://107.150.60.122/live/cctv7hd.m3u8 | 4369ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV7 | http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8?auth=test20251009 | 874ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV7 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+========== CCTV-8 (5/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV8 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8 | 948ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV8 | http://107.150.60.122/live/cctv8hd.m3u8 | 2206ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV8 | http://104.152.209.49:8181/720p/cctv8.m3u8 | 2207ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV8 | http://74.91.26.218:82/live/cctv8hd.m3u8 | 3045ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV8 | http://192.151.150.154/live/cctv8hd.m3u8 | 4592ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV8 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+========== CCTV-9 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV9 | http://cdn5.163189.xyz/163189/cctv9 | 540ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV9 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476893.m3u8 | 841ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV9 | http://192.151.150.154/live/cctv9hd.m3u8 | 6021ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV9 | http://38.75.136.137:98/gslb/dsdqca/cctv9hd.m3u8?auth=test20251009 | 1044ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV9 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV9 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv9 | 5574ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-10 (5/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8 | 919ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | http://173.208.234.146/live/cctv10.m3u8 | 2100ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | http://107.150.60.122/live/cctv10hd.m3u8 | 2151ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | http://192.151.150.154/live/cctv10hd.m3u8 | 2325ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV10 | http://74.91.26.218:82/live/cctv10hd.m3u8 | 4444ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV10 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+========== CCTV-11 (4/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV11 | http://74.91.26.218:82/live/cctv11hd.m3u8 | 2712ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV11 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476897.m3u8 | 3038ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV11 | http://173.208.234.146/live/cctv11.m3u8 | 3185ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV11 | http://192.151.150.154/live/cctv11hd.m3u8 | 3211ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV11 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV11 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv11 | 6236ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-12 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV12 | http://cdn5.163189.xyz/163189/cctv12 | 814ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV12 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476898.m3u8 | 839ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV12 | https://epg.pw/stream/aedb71e61961cd2a5a5b9a8a83b8ae489c9408e6b420593aecb92cc36de628fe.m3u8 | 2897ms | 200 application/x-mpegURL
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV12 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV12 | http://104.152.209.49:8181/720p/cctv12.m3u8 | 8628ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV12 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv12 | 11476ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-13 (4/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV13 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8 | 570ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV13 | http://173.208.234.146/live/cctv13.m3u8 | 1767ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV13 | http://107.150.60.122/live/cctv13hd.m3u8 | 1977ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV13 | http://192.151.150.154/live/cctv13hd.m3u8 | 3053ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV13 | http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8?auth=test20251009 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV13 | https://10.fast.hidns.vip/163189/cctv13/ | 10074ms | <urlopen error timed out>
+========== CCTV-14 (4/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV14 | https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8 | 106ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV14 | http://cdn5.163189.xyz/163189/cctv14 | 874ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV14 | http://104.152.209.49:8181/720p/cctv14.m3u8 | 2248ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV14 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.m3u8 | 2378ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 央视频道 | CCTV14 | http://38.75.136.137:98/gslb/dsdqca/hunwshd.m3u8?auth=test20251009 | 909ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV14 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8 | 5002ms | HTTP Error 502: Bad Gateway
+========== CCTV-15 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV15 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8 | 1577ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV15 | http://192.151.150.154/live/cctv15hd.m3u8 | 1803ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV15 | http://74.91.26.218:82/live/cctv15hd.m3u8 | 4307ms | 200 application/vnd.apple.mpegurl
+  [SKIP] ccsh_full.m3u | 央视频道 | CCTV15 | hhttp://74.91.26.218:82/live/cctv15hd.m3u8 | 0ms | non-http
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV15 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV15 | http://104.152.209.49:8181/720p/cctv15.m3u8 | 6503ms | HTTP Error 502: Bad Gateway
+========== CCTV-16 (3/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV16 | http://cdn5.163189.xyz/163189/cctv16 | 770ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV16 | https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8 | 1973ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV16 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8 | 2686ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV16 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV16 | https://cdn.qd.je/163189.php?id=cctv16 | 5024ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV16 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv16 | 6289ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== CCTV-17 (2/6 usable)
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV17 | http://cdn5.163189.xyz/163189/cctv17 | 553ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 央视频道 | CCTV17 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708820.m3u8 | 1224ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV17 | https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 857ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV17 | https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 4628ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV17 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8 | 5002ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 央视频道 | CCTV17 | https://php.jdshipin.com/TVOD/iptv.php?id=cctv17 | 6606ms | <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+========== 浙江卫视 (4/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 浙江卫视 | http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8 | 176ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 浙江卫视 | http://sagrad.org:8181/3m1080p/zjws.m3u8 | 3196ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 浙江卫视 | https://iptv.catvod.com/catvod.php?id=zjws | 3789ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 浙江卫视 | http://107.150.60.122/live/zjwshd.m3u8 | 4036ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 浙江卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 浙江卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index.m3u8 | 5019ms | HTTP Error 502: Bad Gateway
+========== 江苏卫视 (4/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://204.12.221.218:8181/3m1080p/jsws.m3u8 | 1966ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://173.208.212.130:8181/720p/jsws.m3u8 | 2203ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://107.150.60.122/live/jswshd.m3u8 | 2978ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://74.91.26.218:82/live/jswshd.m3u8 | 5471ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 江苏卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8 | 5023ms | HTTP Error 502: Bad Gateway
+========== 湖南卫视 (2/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 湖南卫视 | https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8 | 115ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 湖南卫视 | http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8 | 621ms | 200 application/x-mpegurl
+  [HTML] ccsh_full.m3u | 卫视频道 | 湖南卫视 | http://198.204.228.26/live/hubwshd.m3u8 | 1018ms | 200 text/html; charset=UTF-8
+  [HTML] ccsh_full.m3u | 卫视频道 | 湖南卫视 | http://192.151.150.154/live/hubwshd.m3u8 | 1416ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 卫视频道 | 湖南卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 湖南卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225610/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+========== 东方卫视 (4/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 东方卫视 | http://107.150.60.122/live/dfwshd.m3u8 | 2224ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 东方卫视 | http://192.151.150.154/live/dfwshd.m3u8 | 2227ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 东方卫视 | https://epg.pw/stream/6aec3ea636542c53729b5c9dd290864ab04d4a69d2b9cb7864a9898779915898.m3u8 | 2244ms | 200 application/x-mpegURL
+  [HLS] ccsh_full.m3u | 卫视频道 | 东方卫视 | http://204.12.221.218:8181/3m1080p/dfwshd.m3u8 | 4300ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 东方卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 东方卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+========== 北京卫视 (3/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8 | 531ms | 200 application/x-mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://204.12.221.218:8181/3m1080p/bjws.m3u8 | 1897ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://107.150.60.122/live/bjwshd.m3u8 | 3339ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225728/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8 | 5020ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 北京卫视 | http://104.152.209.49:8181/720p/bjws.m3u8 | 8198ms | HTTP Error 502: Bad Gateway
+========== 广东卫视 (3/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 广东卫视 | https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8 | 1694ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 广东卫视 | http://107.150.60.122/live/gdwshd.m3u8 | 1817ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 广东卫视 | https://iptv.catvod.com/catvod.php?id=gdws | 3334ms | 200 application/vnd.apple.mpegurl
+  [UNKNOWN] ccsh_full.m3u | 卫视频道 | 广东卫视 | https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4 | 68ms | 200 video/mp4
+  [ERR] ccsh_full.m3u | 卫视频道 | 广东卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 广东卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226374/index.m3u8 | 5002ms | HTTP Error 502: Bad Gateway
+========== 深圳卫视 (4/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 深圳卫视 | https://iptv.catvod.com/catvod.php?id=szws | 1524ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 深圳卫视 | http://74.91.26.218:82/live/szwshd.m3u8 | 1815ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 深圳卫视 | http://192.151.150.154/live/szwshd.m3u8 | 3563ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 深圳卫视 | http://107.150.60.122/live/szwshd.m3u8 | 4385ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 深圳卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8 | 5002ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 深圳卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225739/index.m3u8 | 5013ms | HTTP Error 502: Bad Gateway
+========== 山东卫视 (4/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 山东卫视 | https://iptv.catvod.com/catvod.php?id=sdws | 1004ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 山东卫视 | http://204.12.221.218:8181/3m1080p/sdws.m3u8 | 1824ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 山东卫视 | http://107.150.60.122/live/sdwshd.m3u8 | 1884ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 山东卫视 | http://173.208.212.130:8181/720p/sdws.m3u8 | 3434ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 山东卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226507/index.m3u8 | 5015ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 山东卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8 | 5019ms | HTTP Error 502: Bad Gateway
+========== 安徽卫视 (2/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 安徽卫视 | http://107.150.60.122/live/ahwshd.m3u8 | 2314ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 安徽卫视 | https://iptv.catvod.com/catvod.php?id=ahws | 4831ms | 200 application/vnd.apple.mpegurl
+  [HTML] ccsh_full.m3u | 卫视频道 | 安徽卫视 | https://www.yangshipin.cn/tv/home?pid=600002532 | 144ms | 200 text/html
+  [ERR] ccsh_full.m3u | 卫视频道 | 安徽卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 安徽卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226498/index.m3u8 | 5019ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 安徽卫视 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8 | 10009ms | <urlopen error _ssl.c:993: The handshake operation timed out>
+========== 四川卫视 (2/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 四川卫视 | https://iptv.catvod.com/catvod.php?id=scws | 1283ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 四川卫视 | http://204.12.221.218:8181/3m1080p/scws.m3u8 | 2088ms | 200 application/vnd.apple.mpegurl
+  [ERR] ccsh_full.m3u | 卫视频道 | 四川卫视 | https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 1333ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 卫视频道 | 四川卫视 | https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 4885ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+  [ERR] ccsh_full.m3u | 卫视频道 | 四川卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226513/index.m3u8 | 5024ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 四川卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8 | 5026ms | HTTP Error 502: Bad Gateway
+========== 湖北卫视 (3/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 湖北卫视 | http://120.76.248.139/live/bfgd/4200000102.m3u8 | 77ms | 200 text/html; charset=UTF-8
+  [HLS] guovin_gd.txt | 📡卫视频道 | 湖北卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd | 3000ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 湖北卫视 | http://107.150.60.122/live/hbwshd.m3u8 | 3316ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 湖北卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001027/index.m3u8 | 23ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 湖北卫视 | https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8 | 677ms | <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1010)>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 湖北卫视 | http://iptv.huuc.edu.cn/hls/hbhd.m3u8 | 5056ms | HTTP Error 502: Bad Gateway
+========== 河南卫视 (3/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河南卫视 | http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub | 1840ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河南卫视 | http://107.150.60.122/live/hawshd.m3u8 | 3197ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河南卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd | 4287ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 河南卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001222/index.m3u8 | 12ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 河南卫视 | http://111.59.139.82:11888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0 | 5003ms | HTTP Error 502: Bad Gateway
+  [ERR] guovin_gd.txt | 📡卫视频道 | 河南卫视 | http://173.208.212.130:8181/720p/haws.m3u8 | 7183ms | HTTP Error 502: Bad Gateway
+========== 河北卫视 (4/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河北卫视 | http://120.76.248.139/live/bfgd/4200000108.m3u8 | 101ms | 200 text/html; charset=UTF-8
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河北卫视 | https://event.pull.hebtv.com/live/live101.m3u8 | 168ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河北卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd | 4581ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 河北卫视 | http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub | 6267ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 河北卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001229/index.m3u8 | 19ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 河北卫视 | http://204.12.221.218:8181/3m1080p/hews.m3u8 | 8370ms | HTTP Error 502: Bad Gateway
+========== 江西卫视 (4/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 江西卫视 | http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0 | 62ms | 200 application/vnd.apple.mpegurl; charset=UTF-8
+  [HLS] guovin_gd.txt | 📡卫视频道 | 江西卫视 | http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub | 5112ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 江西卫视 | http://107.150.60.122/live/jxwshd.m3u8 | 5218ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 江西卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd | 6970ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 江西卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001034/index.m3u8 | 0ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 江西卫视 | https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 2083ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+========== 福建东南卫视 (0/0 usable)
+========== 内蒙古卫视 (3/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 内蒙古卫视 | http://play1-qk.nmtv.cn/live/1769652018126032.m3u8 | 192ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 内蒙古卫视 | http://107.150.60.122/live/nmgws.m3u8 | 3747ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 内蒙古卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws | 5070ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 内蒙古卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001068/index.m3u8 | 19ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 内蒙古卫视 | https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 1882ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 内蒙古卫视 | https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk | 6261ms | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
+========== 辽宁卫视 (4/6 usable)
+  [HLS] guovin_gd.txt | 📡卫视频道 | 辽宁卫视 | http://198.204.228.26/live/lnwshd.m3u8 | 2853ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 辽宁卫视 | http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub | 2957ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 辽宁卫视 | http://107.150.60.122/live/lnwshd.m3u8 | 3185ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | 📡卫视频道 | 辽宁卫视 | http://204.12.221.218:8181/3m1080p/lnws.m3u8 | 3888ms | 200 application/vnd.apple.mpegurl
+  [ERR] bigbiggrandg.m3u | 卫视频道 | 辽宁卫视 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001035/index.m3u8 | 13ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+  [ERR] guovin_gd.txt | 📡卫视频道 | 辽宁卫视 | http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd | 7167ms | HTTP Error 502: Bad Gateway
+========== 吉林卫视 (2/6 usable)
+  [HLS] ccsh_full.m3u | 卫视频道 | 吉林卫视 | https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8 | 1111ms | 200 application/vnd.apple.mpegurl
+  [HLS] ccsh_full.m3u | 卫视频道 | 吉林卫视 | https://iptv.catvod.com/catvod.php?id=jlws | 1888ms | 200 application/vnd.apple.mpegurl
+  [UNKNOWN] ccsh_full.m3u | 卫视频道 | 吉林卫视 | http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=jilin&videoTVChannel=jilin&P2PChannelID=pd://cctv_p2p_hdjilin&tai=jilin&VideoName=jilin&channelID=jilin | 130ms | 200 application/x-shockwave-flash
+  [HTML] ccsh_full.m3u | 卫视频道 | 吉林卫视 | http://kkk.888.3116598.xyz/api.php?n=tttt&id=sh6RLU&tk=FgM0vQMejxvG | 1070ms | 200 text/html; charset=UTF-8
+  [ERR] ccsh_full.m3u | 卫视频道 | 吉林卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8 | 5001ms | HTTP Error 502: Bad Gateway
+  [ERR] ccsh_full.m3u | 卫视频道 | 吉林卫视 | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226386/index.m3u8 | 5013ms | HTTP Error 502: Bad Gateway
+========== 上海新闻综合 (0/1 usable)
+  [ERR] bigbiggrandg.m3u | 上海频道 | 上海新闻综合 | http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001014/index.m3u8 | 0ms | <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>
+========== 广东珠江 (2/6 usable)
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广东珠江 | http://r.jdshipin.com/sE5vO | 3087ms | 200 text/plain
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广东珠江 | http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub | 4084ms | 200 application/vnd.apple.mpegurl
+  [HTML] guovin_gd.txt | ☘️广东频道 | 广东珠江 | http://cdn2.163189.xyz/live/gdzj/stream.m3u8 | 1137ms | 200 text/html
+  [HTML] guovin_gd.txt | ☘️广东频道 | 广东珠江 | http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub | 1968ms | 200 text/html; charset=UTF-8
+  [ERR] bigbiggrandg.m3u | •特色 | 广东珠江 | https://php.17186.eu.org/gdtv/web/gdzj.m3u8 | 5138ms | HTTP Error 403: Forbidden
+  [ERR] guovin_gd.txt | ☘️广东频道 | 广东珠江 | http://gxyd.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=2 | 10019ms | timed out
+========== 广州综合 (5/5 usable)
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广州综合 | http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8 | 102ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广州综合 | https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487 | 147ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广州综合 | https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488 | 247ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广州综合 | https://tencentplaybusiness.gztv.com/live/zonghes.m3u8 | 507ms | 200 application/vnd.apple.mpegurl
+  [HLS] guovin_gd.txt | ☘️广东频道 | 广州综合 | http://r.jdshipin.com/iR6Gq | 6139ms | 200 application/vnd.apple.mpegurl
+========== 广州新闻 (0/0 usable)
+========== 苏州新闻综合 (0/1 usable)
+  [HTML] imdazui.m3u |  | 江苏苏州新闻综合 | http://api2.52tb.xyz/info?id=461&token=20230218htjgzi | 2956ms | 200 text/html; charset=utf-8
+========== 南京新闻综合 (0/0 usable)
+========== 杭州综合 (0/3 usable)
+  [ERR] imdazui.m3u |  | 杭州综合 | http://api2.52tb.xyz/info?id=441&token=20230218htjgzi | 5002ms | HTTP Error 502: Bad Gateway
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 杭州综合 | https://stream1.freetv.fun/hang-zhou-zong-he-2.ctv | 10718ms | The read operation timed out
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 杭州综合 | https://stream1.freetv.fun/hang-zhou-zong-he-3.ctv | 10785ms | The read operation timed out
+========== 深圳都市 (0/0 usable)
+========== 山东生活 (0/2 usable)
+  [ERR] iptvorg_cn.m3u |  | 山东生活 (1080p) [Geo-blocked] | http://livealone302.iqilu.com/iqilu/shpd.m3u8 | 98ms | HTTP Error 403: Forbidden
+  [HTML] imdazui.m3u |  | 山东山东生活 | http://api2.52tb.xyz/info?id=527&token=20230218htjgzi | 7195ms | 200 text/html; charset=utf-8
+========== 浙江民生休闲 (0/6 usable)
+  [ERR] bigbiggrandg.m3u | 浙江频道 | 浙江民生休闲 | http://hw-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8 | 5048ms | HTTP Error 502: Bad Gateway
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 浙江民生休闲 | https://stream1.freetv.fun/zhe-jiang-min-sheng-9.m3u8 | 10324ms | The read operation timed out
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 浙江民生休闲 | https://stream1.freetv.fun/zhe-jiang-min-sheng-10.m3u8 | 10349ms | The read operation timed out
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 浙江民生休闲 | https://stream1.freetv.fun/zhe-jiang-min-sheng-8.m3u8 | 10396ms | The read operation timed out
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 浙江民生休闲 | https://stream1.freetv.fun/zhe-jiang-min-sheng-5.m3u8 | 11683ms | The read operation timed out
+  [ERR] guovin_gd.txt | ☘️浙江频道 | 浙江民生休闲 | https://stream1.freetv.fun/zhe-jiang-min-sheng-2.m3u8 | 12670ms | The read operation timed out
+========== 湖北新闻 (0/0 usable)
+========== 河南新闻 (1/3 usable)
+  [HLS] bigbiggrandg.m3u | •广播 | 河南新闻广播 | https://stream.hndt.com/live/xinwen/playlist.m3u8 | 393ms | 200 application/vnd.apple.mpegurl
+  [ERR] imdazui.m3u |  | 河南河南新闻 | http://live.dxhmt.cn:9081/tv/10825-1.m3u8 | 106ms | HTTP Error 404: Not Found
+  [HTML] imdazui.m3u |  | 河南河南新闻 | http://api2.52tb.xyz/info?id=501&token=20230218htjgzi | 5205ms | 200 text/html; charset=utf-8
+========== 重庆新闻 (1/2 usable)
+  [HLS] imdazui.m3u |  | 重庆重庆新闻 | http://stream3.xiancity.cn/5/sd/live.m3u8 | 276ms | 200 application/x-mpegurl
+  [HTML] imdazui.m3u |  | 重庆重庆新闻 | http://api2.52tb.xyz/info?id=611&token=20230218htjgzi | 5851ms | 200 text/html; charset=utf-8
+========== 成都新闻综合 (0/0 usable)
+========== 武汉新闻综合 (0/0 usable)
