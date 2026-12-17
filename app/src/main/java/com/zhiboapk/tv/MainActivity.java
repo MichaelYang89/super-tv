@@ -39,6 +39,8 @@ import androidx.media3.ui.PlayerView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import org.json.JSONObject;
+
 import java.io.File;
 import java.io.FileWriter;
 import java.io.InputStream;
@@ -46,31 +48,42 @@ import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 
 @UnstableApi
 public class MainActivity extends AppCompatActivity {
     private static final String TAG = "zhibo";
     private static final String PREFS = "zhibo_prefs";
+    private static final String PREFS_SOURCE_COOLDOWNS = "source_cooldowns";
+    private static final String PREFS_SOURCE_MEMORY = "source_memory";
     private static final String ASSET_PLAYLIST = "channels.m3u";
     private static final long OVERLAY_HIDE_DELAY_MS = 10000L;
     private static final long STARTUP_TIMEOUT_MS = 15000L;
     private static final long STALL_TIMEOUT_MS = 10000L;
     private static final long STALL_RETRY_RESET_MS = 20000L;
+    private static final long SOURCE_PROBE_DEADLINE_MS = 4000L;
+    private static final long SOURCE_FAILURE_COOLDOWN_MS = 5 * 60 * 1000L;
     private static final String STREAM_UA =
             "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36";
 
     private final Handler ui = new Handler(Looper.getMainLooper());
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final ExecutorService probeExecutor = Executors.newFixedThreadPool(4);
+    private final List<Future<?>> probeFutures = new ArrayList<>();
+    private final List<SourceProbe.Result> probeResults = new ArrayList<>();
     private final List<Channel> allChannels = new ArrayList<>();
     private final List<Channel> channels = new ArrayList<>();
     private final List<String> groupNames = new ArrayList<>();
     private final Map<String, Integer> groupCounts = new HashMap<>();
+    private final Map<String, Long> sourceCooldownUntil = new HashMap<>();
+    private final Map<String, String> preferredSourceMemory = new HashMap<>();
 
     private SharedPreferences prefs;
     private ExoPlayer player;
@@ -103,6 +116,7 @@ public class MainActivity extends AppCompatActivity {
     private boolean showingError = false;
     private long lastBackAt = 0;
     private boolean resumePlaybackOnResume = false;
+    private boolean resumeSelectionOnResume = false;
 
     private boolean sourceStartedPlaying = false;
     private boolean stallRetryUsed = false;
@@ -119,6 +133,9 @@ public class MainActivity extends AppCompatActivity {
     private int videoHeight = 0;
     private int videoBitrate = 0;
     private boolean diagnosticsVisible = false;
+    private boolean sourceSelectionActive = false;
+    private int sourceSelectionToken = 0;
+    private String lastSelectionInfo = "";
 
     private final Runnable hideToastRunnable = new Runnable() {
         @Override
@@ -154,6 +171,7 @@ public class MainActivity extends AppCompatActivity {
                 lastIssue = "起播超时，切换线路";
                 appendLog("startup timeout " + currentChannel.name + " source=" + (currentSourceIndex + 1)
                         + "/" + currentChannel.sourceCount());
+                markSourceFailed(currentChannel, currentSourceIndex, "startup timeout");
                 advanceSource();
                 updateDiagnosticsUi();
             }
@@ -183,6 +201,7 @@ public class MainActivity extends AppCompatActivity {
                 appendLog("stall retry failed " + currentChannel.name + " source=" + (currentSourceIndex + 1)
                         + "/" + currentChannel.sourceCount() + " bufferingMs=" + currentBufferingMs()
                         + " -> next source");
+                markSourceFailed(currentChannel, currentSourceIndex, "stall retry failed");
                 advanceSource();
                 updateDiagnosticsUi();
             }
@@ -199,6 +218,14 @@ public class MainActivity extends AppCompatActivity {
         }
     };
 
+    private final Runnable probeDeadlineRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (!sourceSelectionActive || currentChannel == null) return;
+            finishSourceSelection(currentChannel, sourceSelectionToken);
+        }
+    };
+
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -207,6 +234,8 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
+        loadSourceCooldowns();
+        loadSourceMemory();
         bindViews();
         setupPlayer();
         setupChannelList();
@@ -303,6 +332,7 @@ public class MainActivity extends AppCompatActivity {
                             sourceAdvancePending = true;
                             appendLog("audio-only source " + (currentSourceIndex + 1) + "/" + currentChannel.sourceCount()
                                     + " for " + currentChannel.name);
+                            markSourceFailed(currentChannel, currentSourceIndex, "audio-only");
                             showLoading("该线路没有画面，正在切换线路…");
                             ui.post(new Runnable() {
                                 @Override
@@ -316,6 +346,8 @@ public class MainActivity extends AppCompatActivity {
                         return;
                     }
                     sourceStartedPlaying = true;
+                    clearSourceCooldown(currentChannel, currentSourceIndex);
+                    rememberPreferredSource(currentChannel, currentSourceIndex);
                     if (stallRetryUsed) {
                         ui.removeCallbacks(stablePlaybackRunnable);
                         ui.postDelayed(stablePlaybackRunnable, STALL_RETRY_RESET_MS);
@@ -722,7 +754,163 @@ public class MainActivity extends AppCompatActivity {
         updateChannelUi();
         adapter.setCurrentId(channel.id);
         saveLastChannel(channel);
-        playSource(currentSourceIndex);
+        cancelSourceSelection();
+        if (channel.sourceCount() > 1) {
+            if (!tryPlayRememberedSource(channel)) startSourceSelection(channel);
+        } else {
+            lastSelectionInfo = "单线路，无需探测";
+            playSource(currentSourceIndex);
+        }
+    }
+
+    private boolean tryPlayRememberedSource(final Channel channel) {
+        if (channel == null || channel.sourceCount() <= 1) return false;
+        String rememberedUrl = preferredSourceMemory.get(channel.id);
+        if (rememberedUrl == null || rememberedUrl.isEmpty()) return false;
+        int index = -1;
+        for (int i = 0; i < channel.sources.size(); i++) {
+            if (rememberedUrl.equals(channel.sources.get(i).url)) {
+                index = i;
+                break;
+            }
+        }
+        if (index < 0 || isSourceCoolingDown(channel, index)) {
+            preferredSourceMemory.remove(channel.id);
+            saveSourceMemory();
+            return false;
+        }
+        if (index > 0) {
+            List<StreamSource> reordered = new ArrayList<>();
+            reordered.add(channel.sources.get(index));
+            for (int i = 0; i < channel.sources.size(); i++) {
+                if (i != index) reordered.add(channel.sources.get(i));
+            }
+            channel.sources.clear();
+            channel.sources.addAll(reordered);
+        }
+        channel.preferredSourceIndex = 0;
+        lastSelectionInfo = "沿用上次优选线路，跳过测速";
+        appendLog("select memory " + channel.name + " url=" + rememberedUrl);
+        playSource(0);
+        return true;
+    }
+
+    private void cancelSourceSelection() {
+        sourceSelectionActive = false;
+        sourceSelectionToken++;
+        ui.removeCallbacks(probeDeadlineRunnable);
+        for (Future<?> future : probeFutures) future.cancel(true);
+        probeFutures.clear();
+        probeResults.clear();
+    }
+
+    private void stopPlaybackForSelection() {
+        ui.removeCallbacks(startupTimeoutRunnable);
+        ui.removeCallbacks(stallTimeoutRunnable);
+        ui.removeCallbacks(stablePlaybackRunnable);
+        finishBufferingMeasurement();
+        sourceStartedPlaying = false;
+        stallRetryUsed = false;
+        lastPlayerState = Player.STATE_IDLE;
+        resetVideoFormatInfo();
+        if (player != null) {
+            player.stop();
+            player.clearMediaItems();
+        }
+        updateDiagnosticsUi();
+    }
+
+    private void startSourceSelection(final Channel channel) {
+        cancelSourceSelection();
+        final int token = ++sourceSelectionToken;
+        sourceSelectionActive = true;
+        probeResults.clear();
+        stopPlaybackForSelection();
+        lastSelectionInfo = "正在探测 " + channel.sourceCount() + " 条线路…";
+        showLoading("正在优选线路…");
+        appendLog("select start " + channel.name + " candidates=" + channel.sourceCount());
+        updateDiagnosticsUi();
+        ui.removeCallbacks(probeDeadlineRunnable);
+        ui.postDelayed(probeDeadlineRunnable, SOURCE_PROBE_DEADLINE_MS);
+        for (int i = 0; i < channel.sources.size(); i++) {
+            final int index = i;
+            final StreamSource source = channel.sources.get(i);
+            try {
+                Future<?> future = probeExecutor.submit(new Runnable() {
+                    @Override
+                    public void run() {
+                        final SourceProbe.Result result = SourceProbe.probe(index, source);
+                        ui.post(new Runnable() {
+                            @Override
+                            public void run() {
+                                if (!sourceSelectionActive || sourceSelectionToken != token
+                                        || currentChannel != channel) {
+                                    return;
+                                }
+                                probeResults.add(result);
+                                appendLog("probe " + channel.name + " line=" + (index + 1) + "/"
+                                        + channel.sourceCount() + " " + result.logText());
+                                if (probeResults.size() >= channel.sourceCount()) {
+                                    ui.removeCallbacks(probeDeadlineRunnable);
+                                    finishSourceSelection(channel, token);
+                                }
+                            }
+                        });
+                    }
+                });
+                probeFutures.add(future);
+            } catch (Exception e) {
+                appendLog("probe submit failed " + channel.name + " line=" + (index + 1) + ": " + e);
+            }
+        }
+    }
+
+    private void finishSourceSelection(final Channel channel, final int token) {
+        if (!sourceSelectionActive || token != sourceSelectionToken || currentChannel != channel) return;
+        sourceSelectionActive = false;
+        sourceSelectionToken++;
+        ui.removeCallbacks(probeDeadlineRunnable);
+        for (Future<?> future : probeFutures) future.cancel(true);
+        probeFutures.clear();
+        int count = channel.sourceCount();
+        int okCount = 0;
+        for (SourceProbe.Result result : probeResults) {
+            if (result != null && result.ok) okCount++;
+        }
+        boolean[] penalized = new boolean[count];
+        for (int i = 0; i < count; i++) {
+            penalized[i] = isSourceCoolingDown(channel, i);
+        }
+        List<Integer> order = SourceProbe.rankIndices(count, probeResults, penalized);
+        SourceProbe.Result first = null;
+        for (SourceProbe.Result result : probeResults) {
+            if (result != null && result.index == order.get(0)) {
+                first = result;
+                break;
+            }
+        }
+        if (first == null || !first.ok) {
+            int fallback = channel.preferredSourceIndex;
+            if (fallback < 0 || fallback >= count) fallback = 0;
+            lastSelectionInfo = "探测 " + count + " 条，无可用结果，回退 " + (fallback + 1) + "/" + count;
+            lastIssue = "选线探测未完成，回退原线路";
+            appendLog("select fallback " + channel.name + " " + lastSelectionInfo);
+            probeResults.clear();
+            playSource(fallback);
+            updateDiagnosticsUi();
+            return;
+        }
+        List<StreamSource> reordered = new ArrayList<>();
+        for (int originalIndex : order) reordered.add(channel.sources.get(originalIndex));
+        channel.sources.clear();
+        channel.sources.addAll(reordered);
+        channel.preferredSourceIndex = 0;
+        lastSelectionInfo = "探测 " + count + " 条，成功 " + okCount + " 条，已按实测排序";
+        appendLog("select best " + channel.name + " original=" + (order.get(0) + 1)
+                + "/" + count + " order=" + order + " " + lastSelectionInfo);
+        probeResults.clear();
+        playSource(0);
+        updateDiagnosticsUi();
     }
 
     private void switchSource(int delta) {
@@ -741,6 +929,11 @@ public class MainActivity extends AppCompatActivity {
 
     private void playSource(int index) {
         if (currentChannel == null || player == null) return;
+        boolean interruptedSelection = sourceSelectionActive;
+        cancelSourceSelection();
+        if (interruptedSelection) {
+            lastSelectionInfo = "已取消自动优选，使用当前线路";
+        }
         if (index < 0 || index >= currentChannel.sources.size()) {
             lastIssue = "该频道所有线路均不可用";
             showError("播放失败：该频道所有线路均不可用。\n按上下键切换频道，按确定键打开频道列表。");
@@ -847,6 +1040,7 @@ public class MainActivity extends AppCompatActivity {
             updateDiagnosticsUi();
             return;
         }
+        markSourceFailed(currentChannel, currentSourceIndex, "player error " + error.getErrorCodeName());
         sourceRetries = 0;
         advanceSource();
     }
@@ -885,6 +1079,7 @@ public class MainActivity extends AppCompatActivity {
         maxBufferingMs = 0;
         bufferingStartedAt = 0;
         lastIssue = "无";
+        lastSelectionInfo = "";
         bandwidthEstimateBps = 0;
         droppedVideoFrames = 0;
         resetVideoFormatInfo();
@@ -955,6 +1150,117 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    private String sourceKey(Channel channel, StreamSource source) {
+        if (channel == null || source == null) return "";
+        return channel.id + "|" + source.url;
+    }
+
+    private boolean isSourceCoolingDown(Channel channel, int index) {
+        if (channel == null || index < 0 || index >= channel.sources.size()) return false;
+        Long until = sourceCooldownUntil.get(sourceKey(channel, channel.sources.get(index)));
+        return until != null && until > System.currentTimeMillis();
+    }
+
+    private void markSourceFailed(Channel channel, int index, String reason) {
+        if (channel == null || index < 0 || index >= channel.sources.size()) return;
+        StreamSource source = channel.sources.get(index);
+        long until = System.currentTimeMillis() + SOURCE_FAILURE_COOLDOWN_MS;
+        sourceCooldownUntil.put(sourceKey(channel, source), until);
+        saveSourceCooldowns();
+        appendLog("source cooldown " + channel.name + " line=" + (index + 1) + "/" + channel.sourceCount()
+                + " reason=" + reason + " for=" + (SOURCE_FAILURE_COOLDOWN_MS / 1000L) + "s");
+        if (source.url.equals(preferredSourceMemory.get(channel.id))) {
+            preferredSourceMemory.remove(channel.id);
+            saveSourceMemory();
+            appendLog("forget preferred " + channel.name + " after failure");
+        }
+    }
+
+    private void clearSourceCooldown(Channel channel, int index) {
+        if (channel == null || index < 0 || index >= channel.sources.size()) return;
+        String key = sourceKey(channel, channel.sources.get(index));
+        if (sourceCooldownUntil.remove(key) != null) saveSourceCooldowns();
+    }
+
+    private void rememberPreferredSource(Channel channel, int index) {
+        if (channel == null || index < 0 || index >= channel.sources.size()) return;
+        String url = channel.sources.get(index).url;
+        String old = preferredSourceMemory.get(channel.id);
+        if (url.equals(old)) return;
+        preferredSourceMemory.put(channel.id, url);
+        saveSourceMemory();
+        appendLog("remember preferred " + channel.name + " line=" + (index + 1) + "/" + channel.sourceCount()
+                + " url=" + url);
+    }
+
+    private void loadSourceMemory() {
+        preferredSourceMemory.clear();
+        try {
+            String raw = prefs.getString(PREFS_SOURCE_MEMORY, "");
+            if (raw == null || raw.isEmpty()) return;
+            JSONObject json = new JSONObject(raw);
+            Iterator<String> keys = json.keys();
+            while (keys.hasNext()) {
+                String key = keys.next();
+                String value = json.optString(key, "");
+                if (value != null && !value.isEmpty()) preferredSourceMemory.put(key, value);
+            }
+        } catch (Exception e) {
+            appendLog("load source memory failed: " + e);
+        }
+    }
+
+    private void saveSourceMemory() {
+        try {
+            JSONObject json = new JSONObject();
+            for (Map.Entry<String, String> entry : preferredSourceMemory.entrySet()) {
+                if (entry.getValue() != null && !entry.getValue().isEmpty()) {
+                    json.put(entry.getKey(), entry.getValue());
+                }
+            }
+            prefs.edit().putString(PREFS_SOURCE_MEMORY, json.toString()).apply();
+        } catch (Exception e) {
+            appendLog("save source memory failed: " + e);
+        }
+    }
+
+    private void loadSourceCooldowns() {
+        sourceCooldownUntil.clear();
+        try {
+            String raw = prefs.getString(PREFS_SOURCE_COOLDOWNS, "");
+            if (raw == null || raw.isEmpty()) return;
+            JSONObject json = new JSONObject(raw);
+            long now = System.currentTimeMillis();
+            Iterator<String> keys = json.keys();
+            while (keys.hasNext()) {
+                String key = keys.next();
+                long until = json.optLong(key, 0L);
+                if (until > now) sourceCooldownUntil.put(key, until);
+            }
+        } catch (Exception e) {
+            appendLog("load source cooldowns failed: " + e);
+        }
+    }
+
+    private void saveSourceCooldowns() {
+        try {
+            JSONObject json = new JSONObject();
+            long now = System.currentTimeMillis();
+            Iterator<Map.Entry<String, Long>> iterator = sourceCooldownUntil.entrySet().iterator();
+            while (iterator.hasNext()) {
+                Map.Entry<String, Long> entry = iterator.next();
+                if (entry.getValue() == null || entry.getValue() <= now) {
+                    iterator.remove();
+                } else {
+                    json.put(entry.getKey(), entry.getValue());
+                }
+            }
+            prefs.edit().putString(PREFS_SOURCE_COOLDOWNS, json.toString()).apply();
+        } catch (Exception e) {
+            appendLog("save source cooldowns failed: " + e);
+        }
+    }
+
     private String durationText(long ms) {
         if (ms <= 0) return "—";
         return String.format(Locale.CHINA, "%.1f 秒", ms / 1000.0);
@@ -981,6 +1287,9 @@ public class MainActivity extends AppCompatActivity {
         sb.append("频道：").append(currentChannel.name).append(" · ").append(group).append("\n");
         sb.append("线路：").append(currentSourceIndex + 1).append("/").append(currentChannel.sourceCount())
                 .append(" · ").append(source == null ? "未知" : sourceHost(source.url)).append("\n");
+        if (lastSelectionInfo != null && !lastSelectionInfo.isEmpty()) {
+            sb.append("选线：").append(lastSelectionInfo).append("\n");
+        }
         sb.append("视频：").append(videoCodec).append(" · ").append(resolution);
         if (videoBitrate > 0) sb.append(" · ").append(bitrateText(videoBitrate));
         sb.append("\n");
@@ -1165,6 +1474,10 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onPause() {
         super.onPause();
+        if (sourceSelectionActive) {
+            cancelSourceSelection();
+            resumeSelectionOnResume = true;
+        }
         ui.removeCallbacks(startupTimeoutRunnable);
         ui.removeCallbacks(stallTimeoutRunnable);
         ui.removeCallbacks(stablePlaybackRunnable);
@@ -1179,6 +1492,18 @@ public class MainActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
         hideSystemBars();
+        if (resumeSelectionOnResume) {
+            resumeSelectionOnResume = false;
+            if (currentChannel != null) {
+                if (currentChannel.sourceCount() > 1) {
+                    startSourceSelection(currentChannel);
+                } else {
+                    lastSelectionInfo = "单线路，无需探测";
+                    playSource(currentChannel.preferredSourceIndex);
+                }
+            }
+            return;
+        }
         if (player != null && resumePlaybackOnResume && player.getPlayerError() == null) {
             player.setPlayWhenReady(true);
             if (player.getPlaybackState() == Player.STATE_BUFFERING) {
@@ -1197,6 +1522,8 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onDestroy() {
+        cancelSourceSelection();
+        probeExecutor.shutdownNow();
         ui.removeCallbacksAndMessages(null);
         if (player != null) {
             player.release();
