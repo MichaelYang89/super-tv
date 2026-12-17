@@ -1,9 +1,11 @@
 package com.zhiboapk.tv;
 
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.View;
@@ -27,6 +29,8 @@ import androidx.media3.common.Tracks;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.exoplayer.analytics.AnalyticsListener;
+import androidx.media3.exoplayer.analytics.AnalyticsListener.EventTime;
 import androidx.media3.exoplayer.dash.DashMediaSource;
 import androidx.media3.exoplayer.hls.HlsMediaSource;
 import androidx.media3.exoplayer.source.MediaSource;
@@ -55,6 +59,9 @@ public class MainActivity extends AppCompatActivity {
     private static final String PREFS = "zhibo_prefs";
     private static final String ASSET_PLAYLIST = "channels.m3u";
     private static final long OVERLAY_HIDE_DELAY_MS = 10000L;
+    private static final long STARTUP_TIMEOUT_MS = 15000L;
+    private static final long STALL_TIMEOUT_MS = 10000L;
+    private static final long STALL_RETRY_RESET_MS = 20000L;
     private static final String STREAM_UA =
             "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36";
 
@@ -77,6 +84,7 @@ public class MainActivity extends AppCompatActivity {
     private TextView channelMeta;
     private TextView clockText;
     private TextView bottomHint;
+    private TextView diagnosticsText;
     private TextView switchToast;
     private TextView panelTitle;
     private TextView listStatus;
@@ -95,6 +103,22 @@ public class MainActivity extends AppCompatActivity {
     private boolean showingError = false;
     private long lastBackAt = 0;
     private boolean resumePlaybackOnResume = false;
+
+    private boolean sourceStartedPlaying = false;
+    private boolean stallRetryUsed = false;
+    private int lastPlayerState = Player.STATE_IDLE;
+    private long bufferingStartedAt = 0;
+    private int channelBufferCount = 0;
+    private int playbackRebufferCount = 0;
+    private long maxBufferingMs = 0;
+    private String lastIssue = "无";
+    private long bandwidthEstimateBps = 0;
+    private long droppedVideoFrames = 0;
+    private String videoCodec = "未知";
+    private int videoWidth = 0;
+    private int videoHeight = 0;
+    private int videoBitrate = 0;
+    private boolean diagnosticsVisible = false;
 
     private final Runnable hideToastRunnable = new Runnable() {
         @Override
@@ -124,13 +148,54 @@ public class MainActivity extends AppCompatActivity {
     private final Runnable startupTimeoutRunnable = new Runnable() {
         @Override
         public void run() {
-            if (currentChannel == null || player == null) return;
+            if (currentChannel == null || player == null || sourceStartedPlaying) return;
             if (player.getPlaybackState() == Player.STATE_BUFFERING
                     && !player.isPlaying() && player.getPlayerError() == null) {
+                lastIssue = "起播超时，切换线路";
                 appendLog("startup timeout " + currentChannel.name + " source=" + (currentSourceIndex + 1)
                         + "/" + currentChannel.sourceCount());
                 advanceSource();
+                updateDiagnosticsUi();
             }
+        }
+    };
+
+    private final Runnable stallTimeoutRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (currentChannel == null || player == null || !sourceStartedPlaying) return;
+            if (player.getPlaybackState() != Player.STATE_BUFFERING || player.isPlaying()) return;
+            if (player.getPlayerError() != null) return;
+            if (!stallRetryUsed) {
+                stallRetryUsed = true;
+                lastIssue = "播放缓冲超时，重试当前线路";
+                appendLog("stall timeout " + currentChannel.name + " source=" + (currentSourceIndex + 1)
+                        + "/" + currentChannel.sourceCount() + " bufferingMs=" + currentBufferingMs()
+                        + " -> retry same source");
+                showLoading("缓冲超时，正在重试当前线路…");
+                ui.removeCallbacks(startupTimeoutRunnable);
+                prepareSource(currentSourceIndex);
+                ui.removeCallbacks(stallTimeoutRunnable);
+                ui.postDelayed(stallTimeoutRunnable, STALL_TIMEOUT_MS);
+                updateDiagnosticsUi();
+            } else {
+                lastIssue = "播放缓冲超时，切换线路";
+                appendLog("stall retry failed " + currentChannel.name + " source=" + (currentSourceIndex + 1)
+                        + "/" + currentChannel.sourceCount() + " bufferingMs=" + currentBufferingMs()
+                        + " -> next source");
+                advanceSource();
+                updateDiagnosticsUi();
+            }
+        }
+    };
+
+    private final Runnable stablePlaybackRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (!sourceStartedPlaying || !player.isPlaying()) return;
+            stallRetryUsed = false;
+            appendLog("stall retry re-armed after stable playback");
+            updateDiagnosticsUi();
         }
     };
 
@@ -213,6 +278,7 @@ public class MainActivity extends AppCompatActivity {
         statusText = findViewById(R.id.statusText);
         switchToast = findViewById(R.id.switchToast);
         bottomHint = findViewById(R.id.bottomHint);
+        diagnosticsText = findViewById(R.id.diagnosticsText);
         channelPanel = findViewById(R.id.channelPanel);
         panelTitle = findViewById(R.id.panelTitle);
         listStatus = findViewById(R.id.listStatus);
@@ -227,6 +293,8 @@ public class MainActivity extends AppCompatActivity {
             public void onIsPlayingChanged(boolean isPlaying) {
                 if (isPlaying) {
                     ui.removeCallbacks(startupTimeoutRunnable);
+                    ui.removeCallbacks(stallTimeoutRunnable);
+                    finishBufferingMeasurement();
                     hideStatus();
                     scheduleOverlayHide();
                     sourceRetries = 0;
@@ -247,14 +315,22 @@ public class MainActivity extends AppCompatActivity {
                         }
                         return;
                     }
+                    sourceStartedPlaying = true;
+                    if (stallRetryUsed) {
+                        ui.removeCallbacks(stablePlaybackRunnable);
+                        ui.postDelayed(stablePlaybackRunnable, STALL_RETRY_RESET_MS);
+                    }
                     if (currentChannel != null) {
                         currentChannel.preferredSourceIndex = currentSourceIndex;
                         saveLastChannel(currentChannel);
                     }
                     Format format = player == null ? null : player.getVideoFormat();
+                    updateVideoFormatInfo(format);
                     appendLog("playing " + (currentChannel == null ? "?" : currentChannel.name)
                             + " source=" + (currentSourceIndex + 1) + "/" + (currentChannel == null ? 0 : currentChannel.sourceCount())
-                            + (format == null ? "" : " video=" + format.width + "x" + format.height + " codec=" + format.codecs));
+                            + (format == null ? "" : " video=" + format.width + "x" + format.height + " codec=" + format.codecs)
+                            + " buffers=" + channelBufferCount + " rebuffers=" + playbackRebufferCount);
+                    updateDiagnosticsUi();
                 }
             }
 
@@ -262,16 +338,65 @@ public class MainActivity extends AppCompatActivity {
             public void onPlaybackStateChanged(int state) {
                 if (player == null) return;
                 appendLog("state " + state + " channel=" + (currentChannel == null ? "?" : currentChannel.name));
-                if (state == Player.STATE_BUFFERING && !showingError && player.getCurrentMediaItem() != null) {
+                boolean stateChanged = state != lastPlayerState;
+                if (stateChanged) {
+                    if (state == Player.STATE_BUFFERING) {
+                        channelBufferCount++;
+                        if (sourceStartedPlaying) {
+                            playbackRebufferCount++;
+                            ui.removeCallbacks(stablePlaybackRunnable);
+                        }
+                        if (bufferingStartedAt == 0) {
+                            bufferingStartedAt = SystemClock.elapsedRealtime();
+                        }
+                        if (sourceStartedPlaying && !showingError && player.getPlayerError() == null) {
+                            ui.removeCallbacks(stallTimeoutRunnable);
+                            ui.postDelayed(stallTimeoutRunnable, STALL_TIMEOUT_MS);
+                        }
+                        appendLog("bufferStart ch=" + (currentChannel == null ? "?" : currentChannel.name)
+                                + " source=" + (currentSourceIndex + 1)
+                                + " started=" + sourceStartedPlaying
+                                + " totalBuffers=" + channelBufferCount
+                                + " rebuffers=" + playbackRebufferCount);
+                    } else if (lastPlayerState == Player.STATE_BUFFERING) {
+                        long bufferedFor = currentBufferingMs();
+                        finishBufferingMeasurement();
+                        ui.removeCallbacks(stallTimeoutRunnable);
+                        appendLog("bufferEnd duration=" + bufferedFor
+                                + " totalBuffers=" + channelBufferCount
+                                + " rebuffers=" + playbackRebufferCount);
+                    }
+                    lastPlayerState = state;
+                }
+                if (state == Player.STATE_BUFFERING && stateChanged
+                        && !showingError && player.getCurrentMediaItem() != null) {
                     showLoading("正在缓冲…");
                 } else if (state == Player.STATE_ENDED) {
+                    lastIssue = "直播已结束";
+                    ui.removeCallbacks(startupTimeoutRunnable);
+                    ui.removeCallbacks(stallTimeoutRunnable);
                     showError("直播已结束，按上下键切换频道，按确定键打开频道列表。");
                 }
+                updateDiagnosticsUi();
             }
 
             @Override
             public void onPlayerError(PlaybackException error) {
                 handlePlayerError(error);
+            }
+        });
+        player.addAnalyticsListener(new AnalyticsListener() {
+            @Override
+            public void onBandwidthEstimate(EventTime eventTime, int totalLoadTimeMs,
+                                            long totalBytesLoaded, long bitrateEstimate) {
+                if (bitrateEstimate > 0) bandwidthEstimateBps = bitrateEstimate;
+                updateDiagnosticsUi();
+            }
+
+            @Override
+            public void onDroppedVideoFrames(EventTime eventTime, int droppedFrames, long elapsedMs) {
+                if (droppedFrames > 0) droppedVideoFrames += droppedFrames;
+                updateDiagnosticsUi();
             }
         });
         AudioAttributes audioAttributes = new AudioAttributes.Builder()
@@ -592,6 +717,7 @@ public class MainActivity extends AppCompatActivity {
         if (currentSourceIndex < 0 || currentSourceIndex >= channel.sources.size()) currentSourceIndex = 0;
         sourceRetries = 0;
         showingError = false;
+        resetChannelDiagnostics();
         if (listVisible) hidePanel();
         updateChannelUi();
         adapter.setCurrentId(channel.id);
@@ -616,9 +742,27 @@ public class MainActivity extends AppCompatActivity {
     private void playSource(int index) {
         if (currentChannel == null || player == null) return;
         if (index < 0 || index >= currentChannel.sources.size()) {
+            lastIssue = "该频道所有线路均不可用";
             showError("播放失败：该频道所有线路均不可用。\n按上下键切换频道，按确定键打开频道列表。");
+            updateDiagnosticsUi();
             return;
         }
+        finishBufferingMeasurement();
+        ui.removeCallbacks(startupTimeoutRunnable);
+        ui.removeCallbacks(stallTimeoutRunnable);
+        ui.removeCallbacks(stablePlaybackRunnable);
+        sourceStartedPlaying = false;
+        stallRetryUsed = false;
+        lastPlayerState = Player.STATE_IDLE;
+        resetVideoFormatInfo();
+        prepareSource(index);
+        ui.postDelayed(startupTimeoutRunnable, STARTUP_TIMEOUT_MS);
+        updateDiagnosticsUi();
+    }
+
+    private void prepareSource(int index) {
+        if (currentChannel == null || player == null) return;
+        if (index < 0 || index >= currentChannel.sources.size()) return;
         currentSourceIndex = index;
         sourceAdvancePending = false;
         StreamSource source = currentChannel.sources.get(index);
@@ -660,23 +804,29 @@ public class MainActivity extends AppCompatActivity {
                         .createMediaSource(item);
             }
             showingError = false;
-            ui.removeCallbacks(startupTimeoutRunnable);
-            ui.postDelayed(startupTimeoutRunnable, 15000);
             player.setMediaSource(mediaSource);
             player.prepare();
             player.setPlayWhenReady(true);
         } catch (Exception e) {
             Log.e(TAG, "playSource failed", e);
+            lastIssue = "无法开始播放：" + e.getMessage();
             showError("无法开始播放：" + e.getMessage());
+            updateDiagnosticsUi();
         }
     }
 
     private void handlePlayerError(PlaybackException error) {
         if (currentChannel == null) {
+            lastIssue = "播放失败";
             showError("播放失败，请按确定键打开频道列表。");
+            updateDiagnosticsUi();
             return;
         }
         ui.removeCallbacks(startupTimeoutRunnable);
+        ui.removeCallbacks(stallTimeoutRunnable);
+        ui.removeCallbacks(stablePlaybackRunnable);
+        finishBufferingMeasurement();
+        lastIssue = "播放错误：" + error.getErrorCodeName();
         Log.e(TAG, "player error: " + error.getErrorCodeName() + " " + error.getMessage());
         appendLog("playerError " + error.getErrorCodeName() + " msg=" + error.getMessage() + " cause=" + error.getCause());
         if (sourceRetries < 1) {
@@ -694,6 +844,7 @@ public class MainActivity extends AppCompatActivity {
                     }
                 }
             }, 1000);
+            updateDiagnosticsUi();
             return;
         }
         sourceRetries = 0;
@@ -703,6 +854,9 @@ public class MainActivity extends AppCompatActivity {
     private void advanceSource() {
         if (currentChannel == null) return;
         ui.removeCallbacks(startupTimeoutRunnable);
+        ui.removeCallbacks(stallTimeoutRunnable);
+        ui.removeCallbacks(stablePlaybackRunnable);
+        finishBufferingMeasurement();
         sourceRetries = 0;
         int next = currentSourceIndex + 1;
         if (next < currentChannel.sources.size()) {
@@ -710,7 +864,9 @@ public class MainActivity extends AppCompatActivity {
             playSource(next);
         } else {
             currentChannel.preferredSourceIndex = 0;
+            lastIssue = "该频道所有线路均不可用";
             showError("播放失败：该频道所有线路均不可用。\n按上下键切换频道，按确定键打开频道列表。");
+            updateDiagnosticsUi();
         }
     }
 
@@ -721,6 +877,144 @@ public class MainActivity extends AppCompatActivity {
             if (group.getType() == C.TRACK_TYPE_VIDEO && group.isSelected()) return true;
         }
         return false;
+    }
+
+    private void resetChannelDiagnostics() {
+        channelBufferCount = 0;
+        playbackRebufferCount = 0;
+        maxBufferingMs = 0;
+        bufferingStartedAt = 0;
+        lastIssue = "无";
+        bandwidthEstimateBps = 0;
+        droppedVideoFrames = 0;
+        resetVideoFormatInfo();
+        updateDiagnosticsUi();
+    }
+
+    private void resetVideoFormatInfo() {
+        videoCodec = "未知";
+        videoWidth = 0;
+        videoHeight = 0;
+        videoBitrate = 0;
+    }
+
+    private void finishBufferingMeasurement() {
+        if (bufferingStartedAt <= 0) return;
+        long duration = SystemClock.elapsedRealtime() - bufferingStartedAt;
+        maxBufferingMs = Math.max(maxBufferingMs, duration);
+        bufferingStartedAt = 0;
+    }
+
+    private long currentBufferingMs() {
+        if (bufferingStartedAt <= 0) return 0L;
+        return SystemClock.elapsedRealtime() - bufferingStartedAt;
+    }
+
+    private void updateVideoFormatInfo(Format format) {
+        if (format == null) return;
+        if (format.width > 0 && format.height > 0) {
+            videoWidth = format.width;
+            videoHeight = format.height;
+        }
+        if (format.bitrate > 0) videoBitrate = format.bitrate;
+        String codec = readableCodec(format);
+        if (!"未知".equals(codec)) videoCodec = codec;
+    }
+
+    private String readableCodec(Format format) {
+        if (format == null) return "未知";
+        String mime = format.sampleMimeType == null ? "" : format.sampleMimeType;
+        String base;
+        if ("video/avc".equals(mime)) {
+            base = "H.264";
+        } else if ("video/hevc".equals(mime)) {
+            base = "H.265";
+        } else if ("video/av01".equals(mime)) {
+            base = "AV1";
+        } else if ("video/vp9".equals(mime)) {
+            base = "VP9";
+        } else if ("video/mp4v-es".equals(mime)) {
+            base = "MPEG-4";
+        } else if (format.codecs != null && !format.codecs.isEmpty()) {
+            base = format.codecs;
+        } else {
+            base = mime.isEmpty() ? "未知" : mime;
+        }
+        if (format.codecs != null && !format.codecs.isEmpty() && !base.equals(format.codecs)) {
+            return base + " (" + format.codecs + ")";
+        }
+        return base;
+    }
+
+    private String sourceHost(String url) {
+        try {
+            String host = Uri.parse(url).getHost();
+            return host == null || host.isEmpty() ? "未知" : host;
+        } catch (Exception e) {
+            return "未知";
+        }
+    }
+
+    private String durationText(long ms) {
+        if (ms <= 0) return "—";
+        return String.format(Locale.CHINA, "%.1f 秒", ms / 1000.0);
+    }
+
+    private String bitrateText(long bps) {
+        if (bps <= 0) return "—";
+        return String.format(Locale.CHINA, "%.1f Mbps", bps / 1000000.0);
+    }
+
+    private String buildDiagnosticsText() {
+        StringBuilder sb = new StringBuilder();
+        sb.append("诊断信息（信息/0 关闭）\n");
+        if (currentChannel == null) {
+            sb.append("等待频道加载…");
+            return sb.toString();
+        }
+        String group = currentChannel.group == null || currentChannel.group.isEmpty()
+                ? "其他" : currentChannel.group;
+        StreamSource source = currentSourceIndex >= 0 && currentSourceIndex < currentChannel.sources.size()
+                ? currentChannel.sources.get(currentSourceIndex) : null;
+        String resolution = videoWidth > 0 && videoHeight > 0
+                ? videoWidth + "×" + videoHeight : "未知";
+        sb.append("频道：").append(currentChannel.name).append(" · ").append(group).append("\n");
+        sb.append("线路：").append(currentSourceIndex + 1).append("/").append(currentChannel.sourceCount())
+                .append(" · ").append(source == null ? "未知" : sourceHost(source.url)).append("\n");
+        sb.append("视频：").append(videoCodec).append(" · ").append(resolution);
+        if (videoBitrate > 0) sb.append(" · ").append(bitrateText(videoBitrate));
+        sb.append("\n");
+        long activeBufferMs = currentBufferingMs();
+        long shownMaxBufferMs = Math.max(maxBufferingMs, activeBufferMs);
+        sb.append("缓冲：").append(channelBufferCount).append(" 次（播放中 ")
+                .append(playbackRebufferCount).append(" 次）· 最长 ")
+                .append(durationText(shownMaxBufferMs)).append("\n");
+        sb.append("当前缓冲：").append(durationText(activeBufferMs))
+                .append(" · 丢帧：").append(droppedVideoFrames).append("\n");
+        sb.append("估计带宽：").append(bitrateText(bandwidthEstimateBps)).append("\n");
+        sb.append("最近异常：").append(lastIssue == null ? "无" : lastIssue);
+        return sb.toString();
+    }
+
+    private void updateDiagnosticsUi() {
+        if (diagnosticsText == null) return;
+        if (!diagnosticsVisible) {
+            diagnosticsText.setVisibility(View.GONE);
+            return;
+        }
+        if (player != null) updateVideoFormatInfo(player.getVideoFormat());
+        diagnosticsText.setText(buildDiagnosticsText());
+        diagnosticsText.setVisibility(View.VISIBLE);
+    }
+
+    private void toggleDiagnostics() {
+        diagnosticsVisible = !diagnosticsVisible;
+        updateDiagnosticsUi();
+        if (diagnosticsVisible) {
+            appendLog("diagnostics show " + buildDiagnosticsText().replace("\n", " | "));
+        } else {
+            appendLog("diagnostics hide");
+        }
     }
 
     private void appendLog(String message) {
@@ -794,6 +1088,12 @@ public class MainActivity extends AppCompatActivity {
     @Override
     public boolean onKeyDown(int keyCode, KeyEvent event) {
         appendLog("keyDown " + keyCode + " listVisible=" + listVisible);
+        if (keyCode == KeyEvent.KEYCODE_INFO
+                || keyCode == KeyEvent.KEYCODE_0
+                || keyCode == KeyEvent.KEYCODE_NUMPAD_0) {
+            if (event.getRepeatCount() == 0) toggleDiagnostics();
+            return true;
+        }
         if (keyCode == KeyEvent.KEYCODE_MENU) {
             if (listVisible) hidePanel();
             else showPanel();
@@ -866,6 +1166,9 @@ public class MainActivity extends AppCompatActivity {
     protected void onPause() {
         super.onPause();
         ui.removeCallbacks(startupTimeoutRunnable);
+        ui.removeCallbacks(stallTimeoutRunnable);
+        ui.removeCallbacks(stablePlaybackRunnable);
+        finishBufferingMeasurement();
         if (player != null) {
             resumePlaybackOnResume = player.getPlayWhenReady() && player.getPlaybackState() != Player.STATE_IDLE;
             player.setPlayWhenReady(false);
@@ -880,8 +1183,15 @@ public class MainActivity extends AppCompatActivity {
             player.setPlayWhenReady(true);
             if (player.getPlaybackState() == Player.STATE_BUFFERING) {
                 ui.removeCallbacks(startupTimeoutRunnable);
-                ui.postDelayed(startupTimeoutRunnable, 15000);
+                ui.removeCallbacks(stallTimeoutRunnable);
+                if (sourceStartedPlaying) {
+                    if (bufferingStartedAt == 0) bufferingStartedAt = SystemClock.elapsedRealtime();
+                    ui.postDelayed(stallTimeoutRunnable, STALL_TIMEOUT_MS);
+                } else {
+                    ui.postDelayed(startupTimeoutRunnable, STARTUP_TIMEOUT_MS);
+                }
             }
+            updateDiagnosticsUi();
         }
     }
 
