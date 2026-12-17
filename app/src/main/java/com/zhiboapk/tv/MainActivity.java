@@ -62,6 +62,7 @@ public class MainActivity extends AppCompatActivity {
     private static final String TAG = "zhibo";
     private static final String PREFS = "zhibo_prefs";
     private static final String PREFS_SOURCE_COOLDOWNS = "source_cooldowns";
+    private static final String PREFS_SOURCE_MEMORY = "source_memory";
     private static final String ASSET_PLAYLIST = "channels.m3u";
     private static final long OVERLAY_HIDE_DELAY_MS = 10000L;
     private static final long STARTUP_TIMEOUT_MS = 15000L;
@@ -82,6 +83,7 @@ public class MainActivity extends AppCompatActivity {
     private final List<String> groupNames = new ArrayList<>();
     private final Map<String, Integer> groupCounts = new HashMap<>();
     private final Map<String, Long> sourceCooldownUntil = new HashMap<>();
+    private final Map<String, String> preferredSourceMemory = new HashMap<>();
 
     private SharedPreferences prefs;
     private ExoPlayer player;
@@ -233,6 +235,7 @@ public class MainActivity extends AppCompatActivity {
 
         prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
         loadSourceCooldowns();
+        loadSourceMemory();
         bindViews();
         setupPlayer();
         setupChannelList();
@@ -344,6 +347,7 @@ public class MainActivity extends AppCompatActivity {
                     }
                     sourceStartedPlaying = true;
                     clearSourceCooldown(currentChannel, currentSourceIndex);
+                    rememberPreferredSource(currentChannel, currentSourceIndex);
                     if (stallRetryUsed) {
                         ui.removeCallbacks(stablePlaybackRunnable);
                         ui.postDelayed(stablePlaybackRunnable, STALL_RETRY_RESET_MS);
@@ -750,12 +754,45 @@ public class MainActivity extends AppCompatActivity {
         updateChannelUi();
         adapter.setCurrentId(channel.id);
         saveLastChannel(channel);
+        cancelSourceSelection();
         if (channel.sourceCount() > 1) {
-            startSourceSelection(channel);
+            if (!tryPlayRememberedSource(channel)) startSourceSelection(channel);
         } else {
             lastSelectionInfo = "单线路，无需探测";
             playSource(currentSourceIndex);
         }
+    }
+
+    private boolean tryPlayRememberedSource(final Channel channel) {
+        if (channel == null || channel.sourceCount() <= 1) return false;
+        String rememberedUrl = preferredSourceMemory.get(channel.id);
+        if (rememberedUrl == null || rememberedUrl.isEmpty()) return false;
+        int index = -1;
+        for (int i = 0; i < channel.sources.size(); i++) {
+            if (rememberedUrl.equals(channel.sources.get(i).url)) {
+                index = i;
+                break;
+            }
+        }
+        if (index < 0 || isSourceCoolingDown(channel, index)) {
+            preferredSourceMemory.remove(channel.id);
+            saveSourceMemory();
+            return false;
+        }
+        if (index > 0) {
+            List<StreamSource> reordered = new ArrayList<>();
+            reordered.add(channel.sources.get(index));
+            for (int i = 0; i < channel.sources.size(); i++) {
+                if (i != index) reordered.add(channel.sources.get(i));
+            }
+            channel.sources.clear();
+            channel.sources.addAll(reordered);
+        }
+        channel.preferredSourceIndex = 0;
+        lastSelectionInfo = "沿用上次优选线路，跳过测速";
+        appendLog("select memory " + channel.name + " url=" + rememberedUrl);
+        playSource(0);
+        return true;
     }
 
     private void cancelSourceSelection() {
@@ -1132,12 +1169,59 @@ public class MainActivity extends AppCompatActivity {
         saveSourceCooldowns();
         appendLog("source cooldown " + channel.name + " line=" + (index + 1) + "/" + channel.sourceCount()
                 + " reason=" + reason + " for=" + (SOURCE_FAILURE_COOLDOWN_MS / 1000L) + "s");
+        if (source.url.equals(preferredSourceMemory.get(channel.id))) {
+            preferredSourceMemory.remove(channel.id);
+            saveSourceMemory();
+            appendLog("forget preferred " + channel.name + " after failure");
+        }
     }
 
     private void clearSourceCooldown(Channel channel, int index) {
         if (channel == null || index < 0 || index >= channel.sources.size()) return;
         String key = sourceKey(channel, channel.sources.get(index));
         if (sourceCooldownUntil.remove(key) != null) saveSourceCooldowns();
+    }
+
+    private void rememberPreferredSource(Channel channel, int index) {
+        if (channel == null || index < 0 || index >= channel.sources.size()) return;
+        String url = channel.sources.get(index).url;
+        String old = preferredSourceMemory.get(channel.id);
+        if (url.equals(old)) return;
+        preferredSourceMemory.put(channel.id, url);
+        saveSourceMemory();
+        appendLog("remember preferred " + channel.name + " line=" + (index + 1) + "/" + channel.sourceCount()
+                + " url=" + url);
+    }
+
+    private void loadSourceMemory() {
+        preferredSourceMemory.clear();
+        try {
+            String raw = prefs.getString(PREFS_SOURCE_MEMORY, "");
+            if (raw == null || raw.isEmpty()) return;
+            JSONObject json = new JSONObject(raw);
+            Iterator<String> keys = json.keys();
+            while (keys.hasNext()) {
+                String key = keys.next();
+                String value = json.optString(key, "");
+                if (value != null && !value.isEmpty()) preferredSourceMemory.put(key, value);
+            }
+        } catch (Exception e) {
+            appendLog("load source memory failed: " + e);
+        }
+    }
+
+    private void saveSourceMemory() {
+        try {
+            JSONObject json = new JSONObject();
+            for (Map.Entry<String, String> entry : preferredSourceMemory.entrySet()) {
+                if (entry.getValue() != null && !entry.getValue().isEmpty()) {
+                    json.put(entry.getKey(), entry.getValue());
+                }
+            }
+            prefs.edit().putString(PREFS_SOURCE_MEMORY, json.toString()).apply();
+        } catch (Exception e) {
+            appendLog("save source memory failed: " + e);
+        }
     }
 
     private void loadSourceCooldowns() {
